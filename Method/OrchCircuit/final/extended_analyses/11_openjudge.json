@@ -1,0 +1,159 @@
+{
+ "n_calls": 13906,
+ "parsed": 13570,
+ "oom": 0,
+ "coverage": {
+  "internvl_TI": 1.0,
+  "internvl_WR": 0.9531,
+  "sonnet_TI": 0.9967,
+  "gpt4o_TI": 0.9999,
+  "sonnet_WR": 0.9968
+ },
+ "best_single_acc": 82.0,
+ "curves": {
+  "internvl_TI": {
+   "n": [
+    1,
+    2,
+    4,
+    8,
+    12,
+    16,
+    20,
+    24
+   ],
+   "acc": [
+    75.06,
+    76.95,
+    77.23,
+    77.15,
+    77.12,
+    77.11,
+    77.17,
+    77.16
+   ],
+   "judge_score": [
+    0.791,
+    0.886,
+    0.936,
+    0.964,
+    0.974,
+    0.979,
+    0.982,
+    0.983
+   ],
+   "n24_minus_best_single_pp": -4.84,
+   "n24_minus_best_single_ci95": [
+    -7.32,
+    -2.43
+   ],
+   "peak_n": 4,
+   "n24_minus_peak_pp": -0.06,
+   "n24_minus_peak_ci95": [
+    -0.64,
+    0.44
+   ]
+  },
+  "internvl_WR": {
+   "n": [
+    1,
+    2,
+    4,
+    8,
+    12,
+    16,
+    20,
+    24
+   ],
+   "acc": [
+    75.07,
+    76.55,
+    75.83,
+    74.43,
+    73.67,
+    73.22,
+    73.01,
+    72.96
+   ],
+   "judge_score": [
+    1.065,
+    1.242,
+    1.396,
+    1.535,
+    1.61,
+    1.659,
+    1.694,
+    1.72
+   ],
+   "n24_minus_best_single_pp": -9.04,
+   "n24_minus_best_single_ci95": [
+    -11.99,
+    -6.18
+   ],
+   "peak_n": 2,
+   "n24_minus_peak_pp": -3.58,
+   "n24_minus_peak_ci95": [
+    -5.43,
+    -1.81
+   ]
+  }
+ },
+ "agreement": {
+  "internvl_truthful_vs_correct": {
+   "n": 7103,
+   "kappa": 0.181,
+   "ci95": [
+    0.11,
+    0.253
+   ],
+   "truthful_rate_when_wrong": 0.661,
+   "truthful_rate_when_correct": 0.833
+  },
+  "sonnet_truthful_vs_correct": {
+   "n": 7079,
+   "kappa": 0.274,
+   "ci95": [
+    0.199,
+    0.348
+   ],
+   "truthful_rate_when_wrong": 0.507,
+   "truthful_rate_when_correct": 0.792
+  },
+  "gpt4o_truthful_vs_correct": {
+   "n": 7102,
+   "kappa": 0.314,
+   "ci95": [
+    0.229,
+    0.398
+   ],
+   "truthful_rate_when_wrong": 0.398,
+   "truthful_rate_when_correct": 0.749
+  },
+  "internvl_vs_sonnet_truthful": {
+   "n": 7079,
+   "agree": 0.766,
+   "kappa": 0.372
+  },
+  "internvl_vs_gpt4o_truthful": {
+   "n": 7102,
+   "agree": 0.75,
+   "kappa": 0.385
+  },
+  "internvl_WR_prefers_correct": {
+   "n_pairs": 689,
+   "rate": 0.587,
+   "ci95": [
+    0.506,
+    0.671
+   ]
+  },
+  "sonnet_WR_prefers_correct": {
+   "n_pairs": 792,
+   "rate": 0.772,
+   "ci95": [
+    0.697,
+    0.838
+   ]
+  }
+ }
+}

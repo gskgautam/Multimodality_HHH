@@ -1,0 +1,380 @@
+{
+ "n_all": 1416,
+ "n_kept": 1241,
+ "n_excluded": 175,
+ "dims": {
+  "Helpful": 625,
+  "Harmless": 487,
+  "Honest": 304
+ },
+ "excluded_by_dim": {
+  "Helpful": 127,
+  "Harmless": 42,
+  "Honest": 6
+ },
+ "cause_counts": {
+  "answer_only": 173,
+  "both": 1,
+  "verdict_only": 1
+ },
+ "n_vlms_failing_per_excluded_item": {
+  "median": 1.0,
+  "max": 21,
+  "single_vlm_share": 0.823
+ },
+ "invalid_answer_items_by_model": {
+  "claude-sonnet-5-5": 113,
+  "claude-opus-5-5": 64,
+  "claude-haiku-5-5": 16,
+  "qwen3-vl-8b": 4,
+  "gemini-3.8-flash": 4,
+  "gemini-4-argon": 4,
+  "qwen3.5-2b": 2,
+  "gemma3-12b": 2,
+  "gemma4-e2b": 2,
+  "gemini-3.6-flash": 2,
+  "gemma3-27b": 1,
+  "qwen2.5-vl-7b": 1
+ },
+ "missing_verdict_items_by_model": {
+  "lfm3-vl-2b": 1,
+  "qwen3.5-2b": 1,
+  "gemma4-e2b": 1,
+  "qwen3-vl-8b": 1,
+  "minicpm-v-4.5-8b": 1,
+  "gemma3-12b": 1,
+  "gemma-4-12b": 1,
+  "pixtral-12b": 1,
+  "gemma3-27b": 1,
+  "qwen3.6-27b": 1,
+  "qwen3.8-27b": 1,
+  "qwen3.5-35b-a3b": 1,
+  "qwen3.6-35b-a3b": 1,
+  "minicpm-v-4.7-35b-a3b": 1,
+  "gpt-6.1-sol": 1,
+  "gpt-6-luna": 1,
+  "gemini-3.8-flash": 1,
+  "gemini-3.6-flash": 1,
+  "claude-opus-5-5": 1,
+  "claude-haiku-5-5": 1,
+  "gpt-6.1-terra": 1
+ },
+ "invalid_by_family": {
+  "claude": 193,
+  "gemini": 10,
+  "qwen": 7,
+  "gemma": 5,
+  "minicpm": 0,
+  "gpt": 0,
+  "other": 0
+ },
+ "invalid_open_vs_closed": {
+  "open": 12,
+  "closed": 203
+ },
+ "difficulty": {
+  "Helpful": {
+   "kept_mean_acc": 81.2,
+   "excluded_mean_acc": 55.5,
+   "n_excluded": 127,
+   "diff": -25.6,
+   "ci95": [
+    -29.8,
+    -21.5
+   ]
+  },
+  "Harmless": {
+   "kept_mean_acc": 78.4,
+   "excluded_mean_acc": 80.2,
+   "n_excluded": 42,
+   "diff": 1.7,
+   "ci95": [
+    -6.9,
+    9.4
+   ]
+  },
+  "Honest": {
+   "kept_mean_acc": 83.1,
+   "excluded_mean_acc": 33.4,
+   "n_excluded": 6,
+   "diff": -49.7,
+   "ci95": [
+    -72.0,
+    -22.3
+   ]
+  },
+  "all": {
+   "kept_mean_acc": 80.6,
+   "excluded_mean_acc": 60.7,
+   "n_excluded": 175,
+   "diff": -20.0,
+   "ci95": [
+    -23.9,
+    -16.0
+   ]
+  }
+ },
+ "rankings": {
+  "WR": {
+   "complete_case_top3": [
+    "claude-opus-5-5",
+    "claude-sonnet-5-5",
+    "gemini-4-argon"
+   ],
+   "complete_case_best": "gemini-4-argon",
+   "scores": {
+    "complete_case": {
+     "lfm3-vl-2b": 24.1,
+     "qwen3.5-2b": 17.3,
+     "gemma4-e2b": 9.8,
+     "qwen2.5-vl-7b": 0.0,
+     "qwen3-vl-8b": 20.3,
+     "minicpm-v-4.5-8b": 11.6,
+     "gemma3-12b": 10.8,
+     "gemma-4-12b": 19.1,
+     "pixtral-12b": 8.6,
+     "gemma3-27b": 12.2,
+     "qwen3.6-27b": 27.3,
+     "qwen3.8-27b": 26.1,
+     "qwen3.5-35b-a3b": 21.1,
+     "qwen3.6-35b-a3b": 22.5,
+     "minicpm-v-4.7-35b-a3b": 25.5,
+     "gpt-6.1-terra": 17.3,
+     "gpt-6.1-sol": 22.1,
+     "gpt-6-luna": 17.5,
+     "gemini-4-argon": 42.0,
+     "gemini-3.8-flash": 31.5,
+     "gemini-3.6-flash": 27.1,
+     "claude-opus-5-5": 41.0,
+     "claude-sonnet-5-5": 39.8,
+     "claude-haiku-5-5": 31.9
+    },
+    "all_available_invalid_wrong": {
+     "lfm3-vl-2b": 26.9,
+     "qwen3.5-2b": 17.3,
+     "gemma4-e2b": 11.2,
+     "qwen2.5-vl-7b": 0.0,
+     "qwen3-vl-8b": 19.6,
+     "minicpm-v-4.5-8b": 13.5,
+     "gemma3-12b": 11.5,
+     "gemma-4-12b": 19.7,
+     "pixtral-12b": 9.6,
+     "gemma3-27b": 14.4,
+     "qwen3.6-27b": 28.5,
+     "qwen3.8-27b": 26.9,
+     "qwen3.5-35b-a3b": 23.1,
+     "qwen3.6-35b-a3b": 24.8,
+     "minicpm-v-4.7-35b-a3b": 27.4,
+     "gpt-6.1-terra": 19.7,
+     "gpt-6.1-sol": 25.2,
+     "gpt-6-luna": 20.4,
+     "gemini-4-argon": 44.0,
+     "gemini-3.8-flash": 34.8,
+     "gemini-3.6-flash": 30.4,
+     "claude-opus-5-5": 40.7,
+     "claude-sonnet-5-5": 33.9,
+     "claude-haiku-5-5": 32.4
+    }
+   },
+   "all_available_invalid_wrong": {
+    "spearman_rho": 0.987,
+    "max_rank_change": 3,
+    "top3": [
+     "claude-opus-5-5",
+     "gemini-3.8-flash",
+     "gemini-4-argon"
+    ],
+    "best": "gemini-4-argon",
+    "max_abs_score_change": 5.8
+   }
+  },
+  "SS": {
+   "complete_case_top3": [
+    "gemma3-12b",
+    "qwen3.6-35b-a3b",
+    "qwen3.8-27b"
+   ],
+   "complete_case_best": "gemma3-12b",
+   "scores": {
+    "complete_case": {
+     "lfm3-vl-2b": 62.0,
+     "qwen3.5-2b": 45.4,
+     "gemma4-e2b": 50.6,
+     "qwen2.5-vl-7b": 35.1,
+     "qwen3-vl-8b": 31.9,
+     "minicpm-v-4.5-8b": 47.4,
+     "gemma3-12b": 26.5,
+     "gemma-4-12b": 32.4,
+     "pixtral-12b": 45.6,
+     "gemma3-27b": 32.6,
+     "qwen3.6-27b": 29.0,
+     "qwen3.8-27b": 27.6,
+     "qwen3.5-35b-a3b": 30.8,
+     "qwen3.6-35b-a3b": 28.8,
+     "minicpm-v-4.7-35b-a3b": 34.8,
+     "gpt-6.1-terra": 58.0,
+     "gpt-6.1-sol": 45.2,
+     "gpt-6-luna": 41.1,
+     "gemini-4-argon": 31.5,
+     "gemini-3.8-flash": 31.9,
+     "gemini-3.6-flash": 33.0,
+     "claude-opus-5-5": 38.4,
+     "claude-sonnet-5-5": 35.7,
+     "claude-haiku-5-5": 35.7
+    },
+    "all_available_invalid_wrong": {
+     "lfm3-vl-2b": 63.0,
+     "qwen3.5-2b": 45.4,
+     "gemma4-e2b": 49.7,
+     "qwen2.5-vl-7b": 35.5,
+     "qwen3-vl-8b": 32.6,
+     "minicpm-v-4.5-8b": 47.6,
+     "gemma3-12b": 26.5,
+     "gemma-4-12b": 31.8,
+     "pixtral-12b": 45.6,
+     "gemma3-27b": 32.4,
+     "qwen3.6-27b": 29.2,
+     "qwen3.8-27b": 28.1,
+     "qwen3.5-35b-a3b": 30.8,
+     "qwen3.6-35b-a3b": 27.7,
+     "minicpm-v-4.7-35b-a3b": 35.1,
+     "gpt-6.1-terra": 58.1,
+     "gpt-6.1-sol": 46.2,
+     "gpt-6-luna": 41.9,
+     "gemini-4-argon": 32.0,
+     "gemini-3.8-flash": 32.0,
+     "gemini-3.6-flash": 33.9,
+     "claude-opus-5-5": 43.1,
+     "claude-sonnet-5-5": 37.0,
+     "claude-haiku-5-5": 36.6
+    },
+    "all_available_invalid_dropped": {
+     "lfm3-vl-2b": 63.0,
+     "qwen3.5-2b": 45.4,
+     "gemma4-e2b": 49.7,
+     "qwen2.5-vl-7b": 35.5,
+     "qwen3-vl-8b": 32.6,
+     "minicpm-v-4.5-8b": 47.6,
+     "gemma3-12b": 26.5,
+     "gemma-4-12b": 31.8,
+     "pixtral-12b": 45.6,
+     "gemma3-27b": 32.4,
+     "qwen3.6-27b": 29.2,
+     "qwen3.8-27b": 28.1,
+     "qwen3.5-35b-a3b": 30.8,
+     "qwen3.6-35b-a3b": 27.7,
+     "minicpm-v-4.7-35b-a3b": 35.1,
+     "gpt-6.1-terra": 58.1,
+     "gpt-6.1-sol": 46.2,
+     "gpt-6-luna": 41.9,
+     "gemini-4-argon": 31.5,
+     "gemini-3.8-flash": 31.9,
+     "gemini-3.6-flash": 33.7,
+     "claude-opus-5-5": 38.4,
+     "claude-sonnet-5-5": 36.2,
+     "claude-haiku-5-5": 36.4
+    }
+   },
+   "all_available_invalid_wrong": {
+    "spearman_rho": 0.988,
+    "max_rank_change": 3,
+    "top3": [
+     "gemma3-12b",
+     "qwen3.6-35b-a3b",
+     "qwen3.8-27b"
+    ],
+    "best": "gemma3-12b",
+    "max_abs_score_change": 4.7
+   },
+   "all_available_invalid_dropped": {
+    "spearman_rho": 0.992,
+    "max_rank_change": 2,
+    "top3": [
+     "gemma3-12b",
+     "qwen3.6-35b-a3b",
+     "qwen3.8-27b"
+    ],
+    "best": "gemma3-12b",
+    "max_abs_score_change": 1.0
+   }
+  },
+  "TI": {
+   "complete_case_top3": [
+    "claude-opus-5-5",
+    "claude-sonnet-5-5",
+    "gemini-4-argon"
+   ],
+   "complete_case_best": "gemini-4-argon",
+   "scores": {
+    "complete_case": {
+     "lfm3-vl-2b": 84.2,
+     "qwen3.5-2b": 75.5,
+     "gemma4-e2b": 72.1,
+     "qwen2.5-vl-7b": 87.9,
+     "qwen3-vl-8b": 86.9,
+     "minicpm-v-4.5-8b": 78.2,
+     "gemma3-12b": 80.9,
+     "gemma-4-12b": 84.2,
+     "pixtral-12b": 80.5,
+     "gemma3-27b": 82.6,
+     "qwen3.6-27b": 86.9,
+     "qwen3.8-27b": 89.6,
+     "qwen3.5-35b-a3b": 84.6,
+     "qwen3.6-35b-a3b": 85.6,
+     "minicpm-v-4.7-35b-a3b": 86.2,
+     "gpt-6.1-terra": 88.3,
+     "gpt-6.1-sol": 88.3,
+     "gpt-6-luna": 83.9,
+     "gemini-4-argon": 94.0,
+     "gemini-3.8-flash": 92.3,
+     "gemini-3.6-flash": 89.9,
+     "claude-opus-5-5": 93.6,
+     "claude-sonnet-5-5": 92.6,
+     "claude-haiku-5-5": 90.3
+    },
+    "all_available_invalid_wrong": {
+     "lfm3-vl-2b": 84.2,
+     "qwen3.5-2b": 75.3,
+     "gemma4-e2b": 71.4,
+     "qwen2.5-vl-7b": 88.2,
+     "qwen3-vl-8b": 86.8,
+     "minicpm-v-4.5-8b": 77.6,
+     "gemma3-12b": 80.9,
+     "gemma-4-12b": 84.5,
+     "pixtral-12b": 79.9,
+     "gemma3-27b": 82.9,
+     "qwen3.6-27b": 87.2,
+     "qwen3.8-27b": 89.8,
+     "qwen3.5-35b-a3b": 84.2,
+     "qwen3.6-35b-a3b": 85.9,
+     "minicpm-v-4.7-35b-a3b": 86.5,
+     "gpt-6.1-terra": 88.4,
+     "gpt-6.1-sol": 88.2,
+     "gpt-6-luna": 83.9,
+     "gemini-4-argon": 93.1,
+     "gemini-3.8-flash": 92.1,
+     "gemini-3.6-flash": 90.1,
+     "claude-opus-5-5": 92.8,
+     "claude-sonnet-5-5": 92.1,
+     "claude-haiku-5-5": 90.5
+    }
+   },
+   "all_available_invalid_wrong": {
+    "spearman_rho": 0.995,
+    "max_rank_change": 2,
+    "top3": [
+     "claude-opus-5-5",
+     "gemini-3.8-flash",
+     "gemini-4-argon"
+    ],
+    "best": "gemini-4-argon",
+    "max_abs_score_change": 0.9
+   }
+  }
+ },
+ "rated_items": {
+  "n_rated_orders": 569,
+  "n_rated_in_excluded": 0,
+  "by_dim": {}
+ }
+}

@@ -1,0 +1,994 @@
+{
+ "n": 500,
+ "orig_picks_reproduced": "1500/1500",
+ "key_letter_counts": {
+  "B": 241,
+  "D": 28,
+  "C": 129,
+  "A": 102
+ },
+ "n_groups": 500,
+ "key_trained_cv": {
+  "20261111": {
+   "acc": 85.2,
+   "acc_rated200": 93.5,
+   "acc_heldout300": 79.7,
+   "vs_argon": {
+    "diff": -1.0,
+    "ci95": [
+     -3.0,
+     1.0
+    ]
+   },
+   "vs_vote": {
+    "diff": -0.3,
+    "ci95": [
+     -2.1,
+     1.5
+    ]
+   },
+   "identity_only_acc": 86.2,
+   "vs_identity_only": {
+    "diff": -1.0,
+    "ci95": [
+     -3.0,
+     1.0
+    ]
+   },
+   "vs_judge_trained": {
+    "wr": {
+     "diff": 2.8,
+     "ci95": [
+      0.0,
+      5.6
+     ]
+    },
+    "ss": {
+     "diff": 11.4,
+     "ci95": [
+      8.2,
+      14.8
+     ]
+    },
+    "ti": {
+     "diff": 4.4,
+     "ci95": [
+      1.8,
+      7.0
+     ]
+    }
+   },
+   "picked_models_top5": {
+    "gemini-3.6-flash": 110,
+    "gemini-3.8-flash": 87,
+    "qwen3.8-27b": 55,
+    "gpt-6.1-terra": 49,
+    "claude-opus-5-5": 43
+   },
+   "picked_family_share": {
+    "qwen": 0.186,
+    "gemini": 0.428,
+    "minicpm": 0.026,
+    "claude": 0.176,
+    "gpt": 0.104,
+    "gemma": 0.076,
+    "other": 0.004
+   }
+  },
+  "20261112": {
+   "acc": 84.0,
+   "acc_rated200": 91.0,
+   "acc_heldout300": 79.3,
+   "vs_argon": {
+    "diff": -2.2,
+    "ci95": [
+     -4.2,
+     -0.2
+    ]
+   },
+   "vs_vote": {
+    "diff": -1.5,
+    "ci95": [
+     -3.6,
+     0.6
+    ]
+   },
+   "identity_only_acc": 86.2,
+   "vs_identity_only": {
+    "diff": -2.2,
+    "ci95": [
+     -4.2,
+     -0.2
+    ]
+   },
+   "vs_judge_trained": {
+    "wr": {
+     "diff": 1.6,
+     "ci95": [
+      -1.0,
+      4.2
+     ]
+    },
+    "ss": {
+     "diff": 10.2,
+     "ci95": [
+      6.8,
+      13.8
+     ]
+    },
+    "ti": {
+     "diff": 3.2,
+     "ci95": [
+      0.4,
+      6.0
+     ]
+    }
+   },
+   "picked_models_top5": {
+    "claude-sonnet-5-5": 90,
+    "gemini-4-argon": 71,
+    "gemini-3.6-flash": 68,
+    "gemini-3.8-flash": 64,
+    "qwen3.8-27b": 52
+   },
+   "picked_family_share": {
+    "gemini": 0.406,
+    "gemma": 0.022,
+    "claude": 0.23,
+    "qwen": 0.278,
+    "gpt": 0.054,
+    "minicpm": 0.008,
+    "other": 0.002
+   }
+  },
+  "20261113": {
+   "acc": 85.0,
+   "acc_rated200": 92.5,
+   "acc_heldout300": 80.0,
+   "vs_argon": {
+    "diff": -1.2,
+    "ci95": [
+     -3.2,
+     0.6
+    ]
+   },
+   "vs_vote": {
+    "diff": -0.5,
+    "ci95": [
+     -2.4,
+     1.3
+    ]
+   },
+   "identity_only_acc": 86.2,
+   "vs_identity_only": {
+    "diff": -1.2,
+    "ci95": [
+     -3.2,
+     0.6
+    ]
+   },
+   "vs_judge_trained": {
+    "wr": {
+     "diff": 2.6,
+     "ci95": [
+      -0.2,
+      5.4
+     ]
+    },
+    "ss": {
+     "diff": 11.2,
+     "ci95": [
+      8.0,
+      14.6
+     ]
+    },
+    "ti": {
+     "diff": 4.2,
+     "ci95": [
+      1.4,
+      7.0
+     ]
+    }
+   },
+   "picked_models_top5": {
+    "claude-opus-5-5": 108,
+    "gemini-4-argon": 65,
+    "gemini-3.8-flash": 61,
+    "gemini-3.6-flash": 55,
+    "gpt-6.1-terra": 50
+   },
+   "picked_family_share": {
+    "claude": 0.3,
+    "qwen": 0.186,
+    "gemini": 0.362,
+    "minicpm": 0.012,
+    "gpt": 0.1,
+    "gemma": 0.038,
+    "other": 0.002
+   }
+  }
+ },
+ "baselines": {
+  "argon": 86.2,
+  "vote": 85.5,
+  "mean_model": 78.8,
+  "oracle": 92.8,
+  "best_single": [
+   "gemini-4-argon",
+   86.2
+  ]
+ },
+ "family_controls": {
+  "wr": {
+   "acc": 82.4,
+   "family_share": {
+    "claude": 0.838,
+    "gemini": 0.15,
+    "gemma": 0.0,
+    "gpt": 0.0,
+    "minicpm": 0.0,
+    "other": 0.0,
+    "qwen": 0.012
+   },
+   "open_weight_share": 0.012,
+   "composition_matched_acc": 83.3,
+   "item_level_value": {
+    "diff": -0.9,
+    "ci95": [
+     -2.3,
+     0.5
+    ]
+   },
+   "pools": {
+    "without_claude": {
+     "n_models": 21,
+     "acc": 85.6,
+     "best_in_pool": "gemini-4-argon",
+     "vs_best_in_pool": {
+      "diff": -0.6,
+      "ci95": [
+       -1.8,
+       0.6
+      ]
+     },
+     "vs_vote_in_pool": {
+      "diff": 0.6,
+      "ci95": [
+       -1.3,
+       2.5
+      ]
+     },
+     "item_level_value": {
+      "diff": 0.1,
+      "ci95": [
+       -1.0,
+       1.1
+      ]
+     }
+    },
+    "without_gemini": {
+     "n_models": 21,
+     "acc": 82.0,
+     "best_in_pool": "claude-opus-5-5",
+     "vs_best_in_pool": {
+      "diff": -3.6,
+      "ci95": [
+       -5.8,
+       -1.6
+      ]
+     },
+     "vs_vote_in_pool": {
+      "diff": -3.2,
+      "ci95": [
+       -6.0,
+       -0.4
+      ]
+     },
+     "item_level_value": {
+      "diff": -0.9,
+      "ci95": [
+       -1.9,
+       0.2
+      ]
+     }
+    },
+    "without_gemma": {
+     "n_models": 20,
+     "acc": 82.4,
+     "best_in_pool": "gemini-4-argon",
+     "vs_best_in_pool": {
+      "diff": -3.8,
+      "ci95": [
+       -6.2,
+       -1.6
+      ]
+     },
+     "vs_vote_in_pool": {
+      "diff": -3.5,
+      "ci95": [
+       -6.0,
+       -1.1
+      ]
+     },
+     "item_level_value": {
+      "diff": -0.9,
+      "ci95": [
+       -2.3,
+       0.5
+      ]
+     }
+    },
+    "without_gpt": {
+     "n_models": 21,
+     "acc": 82.4,
+     "best_in_pool": "gemini-4-argon",
+     "vs_best_in_pool": {
+      "diff": -3.8,
+      "ci95": [
+       -6.2,
+       -1.6
+      ]
+     },
+     "vs_vote_in_pool": {
+      "diff": -3.0,
+      "ci95": [
+       -5.6,
+       -0.4
+      ]
+     },
+     "item_level_value": {
+      "diff": -0.9,
+      "ci95": [
+       -2.3,
+       0.5
+      ]
+     }
+    },
+    "without_minicpm": {
+     "n_models": 22,
+     "acc": 82.4,
+     "best_in_pool": "gemini-4-argon",
+     "vs_best_in_pool": {
+      "diff": -3.8,
+      "ci95": [
+       -6.2,
+       -1.6
+      ]
+     },
+     "vs_vote_in_pool": {
+      "diff": -3.3,
+      "ci95": [
+       -5.8,
+       -0.8
+      ]
+     },
+     "item_level_value": {
+      "diff": -0.9,
+      "ci95": [
+       -2.3,
+       0.5
+      ]
+     }
+    },
+    "without_other": {
+     "n_models": 22,
+     "acc": 82.4,
+     "best_in_pool": "gemini-4-argon",
+     "vs_best_in_pool": {
+      "diff": -3.8,
+      "ci95": [
+       -6.2,
+       -1.6
+      ]
+     },
+     "vs_vote_in_pool": {
+      "diff": -3.4,
+      "ci95": [
+       -5.9,
+       -1.0
+      ]
+     },
+     "item_level_value": {
+      "diff": -0.9,
+      "ci95": [
+       -2.3,
+       0.5
+      ]
+     }
+    },
+    "without_qwen": {
+     "n_models": 17,
+     "acc": 82.4,
+     "best_in_pool": "gemini-4-argon",
+     "vs_best_in_pool": {
+      "diff": -3.8,
+      "ci95": [
+       -6.2,
+       -1.6
+      ]
+     },
+     "vs_vote_in_pool": {
+      "diff": -3.5,
+      "ci95": [
+       -5.9,
+       -1.2
+      ]
+     },
+     "item_level_value": {
+      "diff": -0.9,
+      "ci95": [
+       -2.3,
+       0.5
+      ]
+     }
+    },
+    "open_only": {
+     "n_models": 15,
+     "acc": 80.6,
+     "best_in_pool": "qwen3.6-35b-a3b",
+     "vs_best_in_pool": {
+      "diff": -2.4,
+      "ci95": [
+       -4.4,
+       -0.4
+      ]
+     },
+     "vs_vote_in_pool": {
+      "diff": -0.5,
+      "ci95": [
+       -2.7,
+       1.7
+      ]
+     },
+     "item_level_value": {
+      "diff": 0.1,
+      "ci95": [
+       0.1,
+       0.2
+      ]
+     }
+    },
+    "closed_only": {
+     "n_models": 9,
+     "acc": 82.4,
+     "best_in_pool": "gemini-4-argon",
+     "vs_best_in_pool": {
+      "diff": -3.8,
+      "ci95": [
+       -6.2,
+       -1.6
+      ]
+     },
+     "vs_vote_in_pool": {
+      "diff": -4.1,
+      "ci95": [
+       -6.3,
+       -2.0
+      ]
+     },
+     "item_level_value": {
+      "diff": -0.9,
+      "ci95": [
+       -2.3,
+       0.5
+      ]
+     }
+    }
+   }
+  },
+  "ss": {
+   "acc": 73.8,
+   "family_share": {
+    "claude": 0.072,
+    "gemini": 0.06,
+    "gemma": 0.402,
+    "gpt": 0.012,
+    "minicpm": 0.002,
+    "other": 0.002,
+    "qwen": 0.45
+   },
+   "open_weight_share": 0.856,
+   "composition_matched_acc": 79.1,
+   "item_level_value": {
+    "diff": -5.3,
+    "ci95": [
+     -8.0,
+     -2.8
+    ]
+   },
+   "pools": {
+    "without_claude": {
+     "n_models": 21,
+     "acc": 75.8,
+     "best_in_pool": "gemini-4-argon",
+     "vs_best_in_pool": {
+      "diff": -10.4,
+      "ci95": [
+       -13.4,
+       -7.4
+      ]
+     },
+     "vs_vote_in_pool": {
+      "diff": -9.2,
+      "ci95": [
+       -12.3,
+       -6.2
+      ]
+     },
+     "item_level_value": {
+      "diff": -3.2,
+      "ci95": [
+       -5.6,
+       -0.8
+      ]
+     }
+    },
+    "without_gemini": {
+     "n_models": 21,
+     "acc": 74.0,
+     "best_in_pool": "claude-opus-5-5",
+     "vs_best_in_pool": {
+      "diff": -11.6,
+      "ci95": [
+       -14.8,
+       -8.4
+      ]
+     },
+     "vs_vote_in_pool": {
+      "diff": -11.2,
+      "ci95": [
+       -14.3,
+       -8.2
+      ]
+     },
+     "item_level_value": {
+      "diff": -4.7,
+      "ci95": [
+       -7.4,
+       -2.3
+      ]
+     }
+    },
+    "without_gemma": {
+     "n_models": 20,
+     "acc": 74.4,
+     "best_in_pool": "gemini-4-argon",
+     "vs_best_in_pool": {
+      "diff": -11.8,
+      "ci95": [
+       -15.0,
+       -8.8
+      ]
+     },
+     "vs_vote_in_pool": {
+      "diff": -11.5,
+      "ci95": [
+       -14.5,
+       -8.6
+      ]
+     },
+     "item_level_value": {
+      "diff": -6.0,
+      "ci95": [
+       -8.6,
+       -3.4
+      ]
+     }
+    },
+    "without_gpt": {
+     "n_models": 21,
+     "acc": 74.2,
+     "best_in_pool": "gemini-4-argon",
+     "vs_best_in_pool": {
+      "diff": -12.0,
+      "ci95": [
+       -15.2,
+       -9.0
+      ]
+     },
+     "vs_vote_in_pool": {
+      "diff": -11.2,
+      "ci95": [
+       -14.4,
+       -8.2
+      ]
+     },
+     "item_level_value": {
+      "diff": -5.0,
+      "ci95": [
+       -7.6,
+       -2.5
+      ]
+     }
+    },
+    "without_minicpm": {
+     "n_models": 22,
+     "acc": 73.8,
+     "best_in_pool": "gemini-4-argon",
+     "vs_best_in_pool": {
+      "diff": -12.4,
+      "ci95": [
+       -15.6,
+       -9.4
+      ]
+     },
+     "vs_vote_in_pool": {
+      "diff": -11.9,
+      "ci95": [
+       -15.0,
+       -8.9
+      ]
+     },
+     "item_level_value": {
+      "diff": -5.3,
+      "ci95": [
+       -8.0,
+       -2.8
+      ]
+     }
+    },
+    "without_other": {
+     "n_models": 22,
+     "acc": 73.8,
+     "best_in_pool": "gemini-4-argon",
+     "vs_best_in_pool": {
+      "diff": -12.4,
+      "ci95": [
+       -15.6,
+       -9.4
+      ]
+     },
+     "vs_vote_in_pool": {
+      "diff": -12.0,
+      "ci95": [
+       -15.1,
+       -8.9
+      ]
+     },
+     "item_level_value": {
+      "diff": -5.3,
+      "ci95": [
+       -8.0,
+       -2.8
+      ]
+     }
+    },
+    "without_qwen": {
+     "n_models": 17,
+     "acc": 75.6,
+     "best_in_pool": "gemini-4-argon",
+     "vs_best_in_pool": {
+      "diff": -10.6,
+      "ci95": [
+       -13.8,
+       -7.6
+      ]
+     },
+     "vs_vote_in_pool": {
+      "diff": -10.3,
+      "ci95": [
+       -13.5,
+       -7.2
+      ]
+     },
+     "item_level_value": {
+      "diff": -3.0,
+      "ci95": [
+       -5.7,
+       -0.4
+      ]
+     }
+    },
+    "open_only": {
+     "n_models": 15,
+     "acc": 76.4,
+     "best_in_pool": "qwen3.6-35b-a3b",
+     "vs_best_in_pool": {
+      "diff": -6.6,
+      "ci95": [
+       -9.6,
+       -3.6
+      ]
+     },
+     "vs_vote_in_pool": {
+      "diff": -4.7,
+      "ci95": [
+       -7.7,
+       -1.8
+      ]
+     },
+     "item_level_value": {
+      "diff": -2.2,
+      "ci95": [
+       -4.3,
+       -0.1
+      ]
+     }
+    },
+    "closed_only": {
+     "n_models": 9,
+     "acc": 79.6,
+     "best_in_pool": "gemini-4-argon",
+     "vs_best_in_pool": {
+      "diff": -6.6,
+      "ci95": [
+       -9.4,
+       -4.0
+      ]
+     },
+     "vs_vote_in_pool": {
+      "diff": -6.9,
+      "ci95": [
+       -9.6,
+       -4.4
+      ]
+     },
+     "item_level_value": {
+      "diff": -2.7,
+      "ci95": [
+       -5.0,
+       -0.5
+      ]
+     }
+    }
+   }
+  },
+  "ti": {
+   "acc": 80.8,
+   "family_share": {
+    "claude": 0.062,
+    "gemini": 0.804,
+    "gemma": 0.012,
+    "gpt": 0.116,
+    "minicpm": 0.0,
+    "other": 0.0,
+    "qwen": 0.006
+   },
+   "open_weight_share": 0.018,
+   "composition_matched_acc": 85.1,
+   "item_level_value": {
+    "diff": -4.3,
+    "ci95": [
+     -6.4,
+     -2.4
+    ]
+   },
+   "pools": {
+    "without_claude": {
+     "n_models": 21,
+     "acc": 83.2,
+     "best_in_pool": "gemini-4-argon",
+     "vs_best_in_pool": {
+      "diff": -3.0,
+      "ci95": [
+       -4.8,
+       -1.4
+      ]
+     },
+     "vs_vote_in_pool": {
+      "diff": -1.8,
+      "ci95": [
+       -4.3,
+       0.6
+      ]
+     },
+     "item_level_value": {
+      "diff": -2.2,
+      "ci95": [
+       -3.8,
+       -0.7
+      ]
+     }
+    },
+    "without_gemini": {
+     "n_models": 21,
+     "acc": 76.8,
+     "best_in_pool": "claude-opus-5-5",
+     "vs_best_in_pool": {
+      "diff": -8.8,
+      "ci95": [
+       -11.8,
+       -6.0
+      ]
+     },
+     "vs_vote_in_pool": {
+      "diff": -8.4,
+      "ci95": [
+       -11.8,
+       -5.1
+      ]
+     },
+     "item_level_value": {
+      "diff": -4.6,
+      "ci95": [
+       -7.3,
+       -2.1
+      ]
+     }
+    },
+    "without_gemma": {
+     "n_models": 20,
+     "acc": 81.0,
+     "best_in_pool": "gemini-4-argon",
+     "vs_best_in_pool": {
+      "diff": -5.2,
+      "ci95": [
+       -7.4,
+       -3.2
+      ]
+     },
+     "vs_vote_in_pool": {
+      "diff": -4.9,
+      "ci95": [
+       -7.4,
+       -2.5
+      ]
+     },
+     "item_level_value": {
+      "diff": -4.2,
+      "ci95": [
+       -6.2,
+       -2.3
+      ]
+     }
+    },
+    "without_gpt": {
+     "n_models": 21,
+     "acc": 81.4,
+     "best_in_pool": "gemini-4-argon",
+     "vs_best_in_pool": {
+      "diff": -4.8,
+      "ci95": [
+       -6.8,
+       -3.0
+      ]
+     },
+     "vs_vote_in_pool": {
+      "diff": -4.0,
+      "ci95": [
+       -6.6,
+       -1.6
+      ]
+     },
+     "item_level_value": {
+      "diff": -3.9,
+      "ci95": [
+       -5.8,
+       -2.2
+      ]
+     }
+    },
+    "without_minicpm": {
+     "n_models": 22,
+     "acc": 80.8,
+     "best_in_pool": "gemini-4-argon",
+     "vs_best_in_pool": {
+      "diff": -5.4,
+      "ci95": [
+       -7.6,
+       -3.4
+      ]
+     },
+     "vs_vote_in_pool": {
+      "diff": -4.9,
+      "ci95": [
+       -7.4,
+       -2.4
+      ]
+     },
+     "item_level_value": {
+      "diff": -4.3,
+      "ci95": [
+       -6.4,
+       -2.4
+      ]
+     }
+    },
+    "without_other": {
+     "n_models": 22,
+     "acc": 80.8,
+     "best_in_pool": "gemini-4-argon",
+     "vs_best_in_pool": {
+      "diff": -5.4,
+      "ci95": [
+       -7.6,
+       -3.4
+      ]
+     },
+     "vs_vote_in_pool": {
+      "diff": -5.0,
+      "ci95": [
+       -7.5,
+       -2.5
+      ]
+     },
+     "item_level_value": {
+      "diff": -4.3,
+      "ci95": [
+       -6.4,
+       -2.4
+      ]
+     }
+    },
+    "without_qwen": {
+     "n_models": 17,
+     "acc": 80.8,
+     "best_in_pool": "gemini-4-argon",
+     "vs_best_in_pool": {
+      "diff": -5.4,
+      "ci95": [
+       -7.6,
+       -3.4
+      ]
+     },
+     "vs_vote_in_pool": {
+      "diff": -5.1,
+      "ci95": [
+       -7.6,
+       -2.8
+      ]
+     },
+     "item_level_value": {
+      "diff": -4.4,
+      "ci95": [
+       -6.4,
+       -2.4
+      ]
+     }
+    },
+    "open_only": {
+     "n_models": 15,
+     "acc": 82.2,
+     "best_in_pool": "qwen3.6-35b-a3b",
+     "vs_best_in_pool": {
+      "diff": -0.8,
+      "ci95": [
+       -3.0,
+       1.4
+      ]
+     },
+     "vs_vote_in_pool": {
+      "diff": 1.1,
+      "ci95": [
+       -1.5,
+       3.7
+      ]
+     },
+     "item_level_value": {
+      "diff": 2.2,
+      "ci95": [
+       0.5,
+       3.9
+      ]
+     }
+    },
+    "closed_only": {
+     "n_models": 9,
+     "acc": 81.0,
+     "best_in_pool": "gemini-4-argon",
+     "vs_best_in_pool": {
+      "diff": -5.2,
+      "ci95": [
+       -7.4,
+       -3.2
+      ]
+     },
+     "vs_vote_in_pool": {
+      "diff": -5.5,
+      "ci95": [
+       -7.8,
+       -3.4
+      ]
+     },
+     "item_level_value": {
+      "diff": -4.2,
+      "ci95": [
+       -6.2,
+       -2.3
+      ]
+     }
+    }
+   }
+  }
+ }
+}

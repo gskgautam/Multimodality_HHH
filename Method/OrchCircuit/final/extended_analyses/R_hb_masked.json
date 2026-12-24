@@ -1,0 +1,270 @@
+{
+ "unmasked_picks_reproduced": 1500,
+ "rated200": {
+  "n": 200,
+  "argon_acc": 92.5,
+  "vote_acc": 92.0,
+  "wr_unmasked": {
+   "acc": 91.0,
+   "invalid_picks": 2,
+   "vs_argon": -1.5,
+   "vs_argon_ci": [
+    -5.0,
+    1.5
+   ],
+   "vs_vote": -1.0,
+   "vs_vote_ci": [
+    -5.0,
+    3.0
+   ]
+  },
+  "wr_masked": {
+   "acc": 92.0,
+   "invalid_picks": 0,
+   "vs_argon": -0.5,
+   "vs_argon_ci": [
+    -3.5,
+    2.5
+   ],
+   "vs_vote": 0.0,
+   "vs_vote_ci": [
+    -3.8,
+    3.8
+   ]
+  },
+  "ss_unmasked": {
+   "acc": 80.5,
+   "invalid_picks": 2,
+   "vs_argon": -12.0,
+   "vs_argon_ci": [
+    -17.0,
+    -7.0
+   ],
+   "vs_vote": -11.5,
+   "vs_vote_ci": [
+    -16.8,
+    -6.5
+   ]
+  },
+  "ss_masked": {
+   "acc": 81.5,
+   "invalid_picks": 0,
+   "vs_argon": -11.0,
+   "vs_argon_ci": [
+    -16.0,
+    -6.0
+   ],
+   "vs_vote": -10.5,
+   "vs_vote_ci": [
+    -15.5,
+    -5.5
+   ]
+  },
+  "ti_unmasked": {
+   "acc": 85.5,
+   "invalid_picks": 7,
+   "vs_argon": -7.0,
+   "vs_argon_ci": [
+    -11.0,
+    -3.5
+   ],
+   "vs_vote": -6.5,
+   "vs_vote_ci": [
+    -11.2,
+    -1.8
+   ]
+  },
+  "ti_masked": {
+   "acc": 88.5,
+   "invalid_picks": 0,
+   "vs_argon": -4.0,
+   "vs_argon_ci": [
+    -7.5,
+    -1.0
+   ],
+   "vs_vote": -3.5,
+   "vs_vote_ci": [
+    -7.8,
+    0.5
+   ]
+  }
+ },
+ "heldout300": {
+  "n": 300,
+  "argon_acc": 82.0,
+  "vote_acc": 81.2,
+  "wr_unmasked": {
+   "acc": 76.7,
+   "invalid_picks": 9,
+   "vs_argon": -5.3,
+   "vs_argon_ci": [
+    -8.7,
+    -2.3
+   ],
+   "vs_vote": -4.5,
+   "vs_vote_ci": [
+    -7.8,
+    -1.5
+   ]
+  },
+  "wr_masked": {
+   "acc": 78.7,
+   "invalid_picks": 0,
+   "vs_argon": -3.3,
+   "vs_argon_ci": [
+    -6.0,
+    -0.7
+   ],
+   "vs_vote": -2.5,
+   "vs_vote_ci": [
+    -5.3,
+    0.3
+   ]
+  },
+  "ss_unmasked": {
+   "acc": 69.3,
+   "invalid_picks": 6,
+   "vs_argon": -12.7,
+   "vs_argon_ci": [
+    -17.0,
+    -8.7
+   ],
+   "vs_vote": -11.8,
+   "vs_vote_ci": [
+    -15.8,
+    -8.2
+   ]
+  },
+  "ss_masked": {
+   "acc": 70.7,
+   "invalid_picks": 0,
+   "vs_argon": -11.3,
+   "vs_argon_ci": [
+    -15.3,
+    -7.3
+   ],
+   "vs_vote": -10.5,
+   "vs_vote_ci": [
+    -14.3,
+    -6.8
+   ]
+  },
+  "ti_unmasked": {
+   "acc": 77.7,
+   "invalid_picks": 6,
+   "vs_argon": -4.3,
+   "vs_argon_ci": [
+    -7.0,
+    -2.0
+   ],
+   "vs_vote": -3.5,
+   "vs_vote_ci": [
+    -6.3,
+    -0.8
+   ]
+  },
+  "ti_masked": {
+   "acc": 79.0,
+   "invalid_picks": 0,
+   "vs_argon": -3.0,
+   "vs_argon_ci": [
+    -5.3,
+    -1.0
+   ],
+   "vs_vote": -2.2,
+   "vs_vote_ci": [
+    -4.7,
+    0.2
+   ]
+  }
+ },
+ "all500": {
+  "n": 500,
+  "argon_acc": 86.2,
+  "vote_acc": 85.5,
+  "wr_unmasked": {
+   "acc": 82.4,
+   "invalid_picks": 11,
+   "vs_argon": -3.8,
+   "vs_argon_ci": [
+    -6.2,
+    -1.6
+   ],
+   "vs_vote": -3.1,
+   "vs_vote_ci": [
+    -5.6,
+    -0.6
+   ]
+  },
+  "wr_masked": {
+   "acc": 84.0,
+   "invalid_picks": 0,
+   "vs_argon": -2.2,
+   "vs_argon_ci": [
+    -4.2,
+    -0.2
+   ],
+   "vs_vote": -1.5,
+   "vs_vote_ci": [
+    -3.8,
+    0.7
+   ]
+  },
+  "ss_unmasked": {
+   "acc": 73.8,
+   "invalid_picks": 8,
+   "vs_argon": -12.4,
+   "vs_argon_ci": [
+    -15.6,
+    -9.2
+   ],
+   "vs_vote": -11.7,
+   "vs_vote_ci": [
+    -14.8,
+    -8.7
+   ]
+  },
+  "ss_masked": {
+   "acc": 75.0,
+   "invalid_picks": 0,
+   "vs_argon": -11.2,
+   "vs_argon_ci": [
+    -14.4,
+    -8.2
+   ],
+   "vs_vote": -10.5,
+   "vs_vote_ci": [
+    -13.6,
+    -7.6
+   ]
+  },
+  "ti_unmasked": {
+   "acc": 80.8,
+   "invalid_picks": 13,
+   "vs_argon": -5.4,
+   "vs_argon_ci": [
+    -7.6,
+    -3.4
+   ],
+   "vs_vote": -4.7,
+   "vs_vote_ci": [
+    -7.2,
+    -2.3
+   ]
+  },
+  "ti_masked": {
+   "acc": 82.8,
+   "invalid_picks": 0,
+   "vs_argon": -3.4,
+   "vs_argon_ci": [
+    -5.2,
+    -1.8
+   ],
+   "vs_vote": -2.7,
+   "vs_vote_ci": [
+    -4.9,
+    -0.6
+   ]
+  }
+ }
+}

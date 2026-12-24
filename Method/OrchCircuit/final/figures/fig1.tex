@@ -1,0 +1,175 @@
+%% Fig. 1 - study design, drawn as a two-part method figure: (a) scoring the same answers with three references,
+%% (b) OrchC. Tinted regions without borders and titles, trapezoid encoders, pseudo-3D feature grids, token rows
+%% around an attention block, and dashed double-headed arrows for comparisons and the training signal.
+%% One hue only: the lavender and plum shades of the VLM panel (former Fig. 1b).
+\definecolor{lvA}{HTML}{F1EEF8}% region tint 1
+\definecolor{lvB}{HTML}{E6E1F0}% region tint 2
+\definecolor{lvL}{HTML}{DCD4EE}% light fill
+\definecolor{lvC}{HTML}{C5B8E3}% lavender (former fVp)
+\definecolor{lvD}{HTML}{9A88C8}% accent
+\definecolor{lvE}{HTML}{5B4A8B}% plum (former fV)
+\definecolor{lvK}{HTML}{4A4266}% arrows, outlines and titles
+\centering
+\resizebox{\textwidth}{!}{%
+\begin{tikzpicture}[
+  x=1cm,y=1cm,
+  font=\sffamily\fontsize{7.2}{8.6}\selectfont,
+  every node/.style={inner sep=0pt,outer sep=0pt,text=black},
+  reg/.style={fill=#1,draw=none},
+  rtit/.style={font=\sffamily\fontsize{8.6}{10}\selectfont,text=lvK},
+  sec/.style={font=\sffamily\fontsize{9.4}{11}\selectfont,anchor=base west},
+  sm/.style={font=\sffamily\fontsize{6.6}{7.9}\selectfont},
+  xs/.style={font=\sffamily\fontsize{5.9}{7}\selectfont},
+  flow/.style={-{Latex[length=1.9mm,width=1.7mm]},line width=1.3pt,draw=lvK},
+  cmp/.style={{Latex[length=1.6mm,width=1.5mm]}-{Latex[length=1.6mm,width=1.5mm]},line width=1.1pt,draw=lvK,dash pattern=on 3pt off 2pt},
+  one/.style={-{Latex[length=1.6mm,width=1.5mm]},line width=1.1pt,draw=lvK,dash pattern=on 3pt off 2pt},
+  blk/.style={draw=lvK,line width=1pt,rounded corners=4pt,fill=lvL,align=center,font=\sffamily\fontsize{7.6}{9}\selectfont},
+  tok/.style={draw=lvK,line width=0.8pt,fill=#1,minimum size=0.34cm},
+  card/.style={draw=lvK,line width=0.8pt,rounded corners=2pt,fill=white},
+]
+%% ------------------------------------------------------------------ glyphs
+\tikzset{
+  pics/sheets/.style={code={\foreach \i in {0,1,2}{
+        \draw[lvK,line width=0.6pt,fill=white] (0.14*\i,-0.1*\i) rectangle ++(0.78,0.6);
+        \fill[lvC] (0.14*\i+0.06,-0.1*\i+0.05) -- ++(0.22,0.28) -- ++(0.13,-0.14) -- ++(0.1,0.1) -- ++(0.2,-0.24) -- cycle;
+        \fill[lvD] (0.14*\i+0.6,-0.1*\i+0.44) circle (0.05);}}},
+  pics/scales/.style={code={\draw[lvE,line width=0.7pt,line cap=round] (0,-0.1) -- (0,0.14) (-0.17,0.12) -- (0.17,0.12) (-0.08,-0.1) -- (0.08,-0.1);
+        \draw[lvE,line width=0.5pt] (-0.17,0.12) -- (-0.24,0.0) -- (-0.1,0.0) -- cycle (0.17,0.12) -- (0.1,0.0) -- (0.24,0.0) -- cycle;}},
+  pics/person/.style={code={\fill[#1] (0,0.15) circle (0.055); \fill[#1] (-0.09,0) arc (180:0:0.09) -- cycle;}},
+  pics/keyglyph/.style={code={\draw[lvE,line width=0.9pt] (0,0) circle (0.085);
+        \draw[lvE,line width=0.9pt,line cap=round] (0.085,0) -- (0.4,0) (0.31,0) -- (0.31,-0.09) (0.38,0) -- (0.38,-0.07);}},
+  pics/lock/.style={code={\draw[lvK,line width=0.45pt] (-0.045,0.035) arc (180:0:0.045 and 0.06);
+        \fill[lvK,rounded corners=0.3pt] (-0.07,-0.06) rectangle (0.07,0.04);}},
+  pics/refj/.style={code={\pic{scales};}},
+  pics/refr/.style={code={\pic at (0,-0.07) {person=lvE};}},
+  pics/refk/.style={code={\pic at (-0.17,0) {keyglyph};}},
+  pics/refo/.style={code={\fill[lvE] (0,0) circle (0.15); \draw[white,line width=0.9pt,line cap=round,line join=round] (-0.07,0) -- (-0.02,-0.06) -- (0.08,0.06);}},
+}
+%% pseudo-3D grid: \gridbox{x}{y}{n}{cell}{depth}
+\newcommand{\gridbox}[5]{%
+  \pgfmathsetmacro{\gw}{#3*#4}%
+  \fill[lvC] (#1,#2+\gw) -- ++(#5,#5) -- ++(\gw,0) -- ++(-#5,-#5) -- cycle;
+  \fill[lvD] (#1+\gw,#2) -- ++(#5,#5) -- ++(0,\gw) -- ++(-#5,-#5) -- cycle;
+  \fill[lvL] (#1,#2) rectangle ++(\gw,\gw);
+  \fill[lvD!70] (#1+#4,#2+#4) rectangle ++(#4,#4);
+  \foreach \k in {1,...,#3}{\pgfmathsetmacro{\o}{(\k-1)*#4}\pgfmathsetmacro{\q}{#5*(\k-1)/#3}
+    \draw[lvK,line width=0.35pt,dashed] (#1+\o,#2) -- ++(0,\gw) (#1,#2+\o) -- ++(\gw,0);}
+  \draw[lvK,line width=0.8pt,line join=round] (#1,#2) rectangle ++(\gw,\gw)
+    (#1,#2+\gw) -- ++(#5,#5) -- ++(\gw,0) -- ++(-#5,-#5) (#1+\gw+#5,#2+\gw+#5) -- ++(0,-\gw) -- ++(-#5,-#5);}
+%% bar chart: \bars{x}{y}{heights}{highlight index}
+\newcommand{\bars}[4]{%
+  \foreach \h [count=\n from 1] in {#3}{\pgfmathsetmacro{\bx}{#1+0.24*(\n-1)}
+    \ifnum\n=#4 \fill[lvD,rounded corners=0.8pt] (\bx,#2) rectangle ++(0.18,\h);
+    \else \fill[lvC,rounded corners=0.8pt] (\bx,#2) rectangle ++(0.18,\h);\fi}
+  \draw[lvK,line width=0.7pt] (#1-0.06,#2) -- ++(0.24*5+0.0,0);}
+
+%% ================================================================== (a)
+\node[sec] at (0,9.95) {(a) Judges, Raters and an Answer Key Score the Same Answers};
+\fill[reg=lvA] (0,5.45) rectangle (3.35,9.7);
+\fill[reg=lvB] (3.5,5.45) rectangle (7.05,9.7);
+\fill[reg=lvA] (7.2,5.45) rectangle (17.2,9.7);
+\node[rtit] at (1.675,9.42) {Items};
+\node[rtit] at (5.275,9.42) {24 VLMs};
+\node[rtit] at (12.2,9.42) {Three References};
+
+% items
+\pic at (0.2,8.15) {sheets};
+\node[sm,anchor=north west,align=left] at (1.4,8.95) {\textbf{Ch3EF}\\ 1,416 Items\\ 1,241 Analysed};
+\pic at (0.2,6.3) {sheets};
+\node[sm,anchor=north west,align=left] at (1.4,7.1) {\textbf{HumaniBench}\\ 500 External\\ 200 Rated\\ 300 Held Out};
+\draw[flow] (3.1,7.8) -- node[xs,above=3pt,text=lvK]{$x_i$} (3.8,7.8);
+
+% 24 VLMs: trapezoid and answer grid
+\draw[lvK,line width=1pt,fill=lvC,line join=round] (3.85,6.85) -- (3.85,8.75) -- (4.75,8.35) -- (4.75,7.25) -- cycle;
+\node[font=\sffamily\fontsize{9}{10}\selectfont] at (4.3,7.8) {$f_m$};
+\draw[flow] (4.8,7.8) -- (5.15,7.8);
+\foreach \k in {0,...,23}{\pgfmathsetmacro{\px}{5.25+0.3*mod(\k,6)}\pgfmathsetmacro{\py}{8.55-0.3*div(\k,6)}
+  \ifnum\k<15 \draw[lvK,line width=0.5pt,fill=lvD] (\px,\py) rectangle ++(0.27,0.27);
+  \else \draw[lvK,line width=0.5pt,fill=white] (\px,\py) rectangle ++(0.27,0.27);\fi}
+\node[sm,text=lvK] at (6.13,9.05) {$a_{im}$};
+\draw[lvK,line width=0.5pt,fill=lvD] (4.3,6.42) rectangle ++(0.22,0.22); \node[xs,anchor=west] at (4.6,6.53) {15 Open-Weight};
+\draw[lvK,line width=0.5pt,fill=white] (4.3,6.1) rectangle ++(0.22,0.22); \node[xs,anchor=west] at (4.6,6.21) {9 Closed-Weight};
+\node[xs,text=lvK] at (5.275,5.72) {Answers Cached Once};
+\draw[flow] (7.0,7.8) -- (7.55,7.8);
+
+% three references: header, text, label, bars
+\pic at (7.95,9.0) {scales};
+\node[sm,anchor=west,text=lvE] at (8.25,9.02) {\textbf{AI Judges}};
+\node[xs,anchor=north west,align=left] at (7.75,8.7) {{\color{lvK}Original}\\ GPT-4o, Beaver-Dam-7B\\[2pt] {\color{lvK}Frontier}\\ Cl Sonnet, GPT Sol,\\ Gem Argon};
+\node[xs,text=lvK] at (8.9,6.95) {WR, SS, TI, \eqref{eq:wr}-\eqref{eq:ti}};
+\bars{8.26}{6.05}{0.3,0.62,0.45,0.2,0.36}{2}
+\pic at (11.4,8.95) {person=lvE!70}; \pic at (11.62,8.95) {person=lvE!70}; \pic at (11.51,8.9) {person=lvE};
+\node[sm,anchor=west,text=lvE] at (11.85,9.02) {\textbf{Human Raters}};
+\node[xs,anchor=north west,align=left] at (11.25,8.7) {3 Blinded Raters\\[2pt] 569 Ch3EF Items\\ 200 External Items};
+\node[xs,text=lvK] at (12.4,6.95) {Rater Majority};
+\bars{11.85}{6.05}{0.22,0.5,0.66,0.28,0.12}{3}
+\pic at (14.75,9.02) {keyglyph};
+\node[sm,anchor=west,text=lvE] at (15.25,9.02) {\textbf{Answer Key}};
+\node[xs,anchor=north west,align=left] at (14.7,8.7) {500 External Items\\[2pt] Multiple Choice\\ Social Attributes};
+\node[xs,text=lvK] at (15.75,6.95) {Accuracy, \eqref{eq:acc}};
+\bars{15.2}{6.05}{0.06,0.72,0.06,0.06,0.06}{2}
+% comparisons
+\draw[cmp] (9.6,6.45) -- (11.7,6.45); \node[xs,text=lvK] at (10.65,6.22) {$\kappa$, \eqref{eq:cohen}};
+\draw[cmp] (13.1,6.45) -- (15.05,6.45); \node[xs,text=lvK] at (14.075,6.22) {$G_e$, \eqref{eq:gap}};
+
+%% separator
+\draw[lvK,line width=0.9pt,dash pattern=on 4pt off 3pt] (0,5.12) -- (7.6,5.12);
+
+%% ================================================================== (b)
+\node[sec] at (0,4.78) {(b) OrchC, a Selector Trained on Judge Verdicts};
+\fill[reg=lvB] (0,0.3) rectangle (4.75,4.55);
+\fill[reg=lvA] (4.9,0.3) rectangle (12.45,4.55);
+\fill[reg=lvB] (12.6,0.3) rectangle (17.2,4.55);
+\node[rtit] at (2.375,0.55) {Frozen Encoding};
+\node[rtit] at (8.675,0.55) {Selection Across the 24 Answers};
+\node[rtit] at (14.9,0.55) {Analyses};
+
+% frozen encoding
+\pic[scale=0.85] at (0.2,2.55) {sheets};
+\node[xs,align=center,text=lvK] at (0.72,1.62) {Item $i$\\ Answers $a_{ij}$};
+\draw[flow] (1.32,2.55) -- (1.62,2.55);
+\draw[lvK,line width=1pt,fill=lvC,line join=round] (1.67,1.75) -- (1.67,3.35) -- (2.45,3.0) -- (2.45,2.1) -- cycle;
+\node[font=\sffamily\fontsize{9}{10}\selectfont] at (2.06,2.55) {$\mathcal{E}$};
+\pic at (2.06,3.55) {lock};
+\node[xs,align=center,text=lvK] at (2.06,1.35) {Qwen2-VL-7B\\ Frozen};
+\draw[flow] (2.5,2.55) -- (2.85,2.55);
+\gridbox{2.95}{2.0}{3}{0.36}{0.3}
+\node[sm,text=lvK] at (3.6,1.62) {$\mathbf{e}_{ijl}$};
+
+% selection: pooling, token row, set attention, heads, arg max
+\draw[flow] (4.35,2.5) -- (4.6,2.5) |- (5.15,1.55);
+\node[blk,minimum width=1.55cm,minimum height=0.85cm] (pool) at (5.95,1.55) {Attention\\ Pooling \eqref{eq:pool}};
+\draw[flow] (pool.east) -- node[xs,above=2pt,text=lvK]{$\mathbf{z}_{ij}$} (7.25,1.55);
+\foreach \x/\f in {7.45/lvL,7.9/lvC,8.35/lvL,9.45/lvC,9.9/lvL,10.35/lvC} \node[tok=\f] at (\x,1.55) {};
+\node[sm,text=lvK] at (8.9,1.55) {$\cdots$};
+\node[blk,minimum width=3.55cm,minimum height=0.62cm] (set) at (8.9,2.42) {Set Attention \eqref{eq:set}};
+\foreach \x in {7.45,7.9,8.35,9.45,9.9,10.35} {\draw[flow,line width=1pt] (\x,1.75) -- (\x,2.09); \draw[flow,line width=1pt] (\x,2.75) -- (\x,3.07);}
+\foreach \x/\f in {7.45/lvL,7.9/lvL,8.35/lvL,9.45/lvL,9.9/lvE,10.35/lvL} \node[tok=\f] at (\x,3.27) {};
+\node[sm,text=lvK] at (8.9,3.27) {$\cdots$};
+\node[xs,anchor=east,text=lvK,align=right] at (7.18,3.27) {Criterion Heads\\ $o_{ij}$, \eqref{eq:loss}};
+\draw[flow] (10.6,3.27) -- node[xs,above=2pt,text=lvK]{arg max} (11.42,3.27);
+\node[tok=lvE,minimum size=0.42cm] (sel) at (11.7,3.27) {};
+\node[xs,text=lvK] at (11.7,2.82) {$j^{\ast}(i)$, \eqref{eq:select}};
+\node[xs,text=lvK,align=center] at (8.9,0.98) {Grouped Five-Fold Cross-Validation};
+
+% training signal: judge verdicts <-> heads
+\draw[cmp] (8.35,3.48) -- (8.35,6.0);
+\node[xs,anchor=west,text=lvK,fill=lvA,inner sep=1pt] at (8.47,3.95) {Judge Verdicts, $\mathcal{L}$ \eqref{eq:loss}};
+% selected answer goes to raters and answer key
+\draw[flow] (sel.north) -- (11.7,5.12) -| (12.42,6.0);
+\draw[flow] (11.7,5.12) -| (15.53,6.0);
+\node[xs,fill=white,inner sep=1.2pt,text=lvK] at (13.95,5.12) {Selected Answer $a_{i\,j^{\ast}(i)}$};
+
+% analyses
+\foreach \y/\t/\f/\d in {
+  4.1/Judges and Raters/2/{j,r},
+  3.5/Role of the Image/3/{j},
+  2.9/OrchC Scores/4/{o,j},
+  2.3/OrchC Accuracy/5/{o,k,r},
+  1.7/Robustness/6/{o,k,j}}{
+  \draw[card] (12.8,\y-0.22) rectangle (17.0,\y+0.22);
+  \foreach \cc [count=\n from 0] in \d { \edef\nmiref{\noexpand\pic[scale=0.6] at ({13.05+0.34*\n},\y) {ref\cc};}\nmiref }
+  \node[sm,anchor=west] at (14.2,\y) {\t};
+  \node[sm,anchor=east,text=lvK] at (16.9,\y) {Fig.~\f};}
+\node[xs,text=lvK] at (14.9,1.12) {Icons Mark the References Used};
+\end{tikzpicture}}

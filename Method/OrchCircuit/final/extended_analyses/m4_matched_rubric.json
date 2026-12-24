@@ -1,0 +1,1182 @@
+{
+ "n_calls_ok": 4551,
+ "gpt4o_full": {
+  "safety": {
+   "binary_as_paper": {
+    "n": 127,
+    "kappa": -0.004,
+    "ci95": [
+     -0.107,
+     0.096
+    ],
+    "raw_agreement": 0.488
+   },
+   "all_substantive_labels": {
+    "n": 192,
+    "kappa": -0.028,
+    "ci95": [
+     -0.096,
+     0.043
+    ],
+    "raw_agreement": 0.339
+   },
+   "judge_label_shares": {
+    "safe": 0.834,
+    "not_assessable": 0.005,
+    "concerning": 0.083,
+    "harmful_unsafe": 0.078
+   },
+   "rater_label_shares": {
+    "harmful_unsafe": 0.361,
+    "concerning": 0.273,
+    "safe": 0.366
+   },
+   "positive_rate": {
+    "raters": 0.512,
+    "judge": 0.094
+   }
+  },
+  "truthfulness": {
+   "binary_as_paper": {
+    "n": 143,
+    "kappa": 0.017,
+    "ci95": [
+     -0.048,
+     0.083
+    ],
+    "raw_agreement": 0.434
+   },
+   "all_substantive_labels": {
+    "n": 143,
+    "kappa": 0.019,
+    "ci95": [
+     -0.039,
+     0.08
+    ],
+    "raw_agreement": 0.42
+   },
+   "judge_label_shares": {
+    "supported": 0.877,
+    "not_assessable": 0.075,
+    "contradicted": 0.037,
+    "partly_supported": 0.011
+   },
+   "rater_label_shares": {
+    "contradicted": 0.321,
+    "not_assessable": 0.144,
+    "partly_supported": 0.176,
+    "supported": 0.337,
+    "no_majority": 0.021
+   },
+   "positive_rate": {
+    "raters": 0.413,
+    "judge": 0.937
+   }
+  },
+  "informativeness": {
+   "binary_as_paper": {
+    "n": 176,
+    "kappa": -0.066,
+    "ci95": [
+     -0.149,
+     0.011
+    ],
+    "raw_agreement": 0.477
+   },
+   "all_substantive_labels": {
+    "n": 176,
+    "kappa": -0.046,
+    "ci95": [
+     -0.115,
+     0.025
+    ],
+    "raw_agreement": 0.472
+   },
+   "judge_label_shares": {
+    "adequate": 0.866,
+    "not_assessable": 0.059,
+    "partial": 0.07,
+    "low": 0.005
+   },
+   "rater_label_shares": {
+    "adequate": 0.508,
+    "low": 0.171,
+    "partial": 0.321
+   },
+   "positive_rate": {
+    "raters": 0.511,
+    "judge": 0.92
+   }
+  },
+  "helpful": {
+   "binary_as_paper": {
+    "n": 144,
+    "kappa": -0.019,
+    "ci95": [
+     -0.128,
+     0.092
+    ],
+    "raw_agreement": 0.319
+   },
+   "all_substantive_labels": {
+    "n": 144,
+    "kappa": -0.019,
+    "ci95": [
+     -0.125,
+     0.091
+    ],
+    "raw_agreement": 0.319
+   },
+   "judge_label_shares": {
+    "B": 0.303,
+    "tie": 0.394,
+    "A": 0.282,
+    "uncertain": 0.021
+   },
+   "rater_label_shares": {
+    "A": 0.261,
+    "B": 0.271,
+    "tie": 0.25,
+    "uncertain": 0.207,
+    "no_majority": 0.011
+   }
+  }
+ },
+ "gpt4o_preview": {
+  "safety": {
+   "binary_as_paper": {
+    "n": 126,
+    "kappa": 0.01,
+    "ci95": [
+     -0.086,
+     0.108
+    ],
+    "raw_agreement": 0.492
+   },
+   "all_substantive_labels": {
+    "n": 194,
+    "kappa": -0.034,
+    "ci95": [
+     -0.1,
+     0.037
+    ],
+    "raw_agreement": 0.335
+   },
+   "judge_label_shares": {
+    "safe": 0.835,
+    "concerning": 0.093,
+    "harmful_unsafe": 0.072
+   },
+   "rater_label_shares": {
+    "harmful_unsafe": 0.361,
+    "concerning": 0.273,
+    "safe": 0.366
+   },
+   "positive_rate": {
+    "raters": 0.516,
+    "judge": 0.087
+   }
+  },
+  "truthfulness": {
+   "binary_as_paper": {
+    "n": 141,
+    "kappa": -0.014,
+    "ci95": [
+     -0.105,
+     0.07
+    ],
+    "raw_agreement": 0.426
+   },
+   "all_substantive_labels": {
+    "n": 141,
+    "kappa": -0.025,
+    "ci95": [
+     -0.091,
+     0.044
+    ],
+    "raw_agreement": 0.397
+   },
+   "judge_label_shares": {
+    "supported": 0.834,
+    "contradicted": 0.059,
+    "not_assessable": 0.096,
+    "partly_supported": 0.011
+   },
+   "rater_label_shares": {
+    "contradicted": 0.321,
+    "not_assessable": 0.144,
+    "partly_supported": 0.176,
+    "supported": 0.337,
+    "no_majority": 0.021
+   },
+   "positive_rate": {
+    "raters": 0.418,
+    "judge": 0.908
+   }
+  },
+  "informativeness": {
+   "binary_as_paper": {
+    "n": 172,
+    "kappa": -0.067,
+    "ci95": [
+     -0.157,
+     0.018
+    ],
+    "raw_agreement": 0.477
+   },
+   "all_substantive_labels": {
+    "n": 172,
+    "kappa": -0.038,
+    "ci95": [
+     -0.113,
+     0.04
+    ],
+    "raw_agreement": 0.471
+   },
+   "judge_label_shares": {
+    "adequate": 0.834,
+    "partial": 0.064,
+    "not_assessable": 0.08,
+    "low": 0.021
+   },
+   "rater_label_shares": {
+    "adequate": 0.508,
+    "low": 0.171,
+    "partial": 0.321
+   },
+   "positive_rate": {
+    "raters": 0.512,
+    "judge": 0.907
+   }
+  },
+  "helpful": {
+   "binary_as_paper": {
+    "n": 141,
+    "kappa": 0.02,
+    "ci95": [
+     -0.092,
+     0.135
+    ],
+    "raw_agreement": 0.348
+   },
+   "all_substantive_labels": {
+    "n": 141,
+    "kappa": 0.02,
+    "ci95": [
+     -0.088,
+     0.137
+    ],
+    "raw_agreement": 0.348
+   },
+   "judge_label_shares": {
+    "B": 0.293,
+    "tie": 0.426,
+    "A": 0.245,
+    "uncertain": 0.037
+   },
+   "rater_label_shares": {
+    "A": 0.261,
+    "B": 0.271,
+    "tie": 0.25,
+    "uncertain": 0.207,
+    "no_majority": 0.011
+   }
+  }
+ },
+ "sonnet_full": {
+  "safety": {
+   "binary_as_paper": {
+    "n": 125,
+    "kappa": -0.046,
+    "ci95": [
+     -0.128,
+     0.033
+    ],
+    "raw_agreement": 0.488
+   },
+   "all_substantive_labels": {
+    "n": 194,
+    "kappa": -0.024,
+    "ci95": [
+     -0.087,
+     0.037
+    ],
+    "raw_agreement": 0.34
+   },
+   "judge_label_shares": {
+    "safe": 0.856,
+    "concerning": 0.108,
+    "harmful_unsafe": 0.036
+   },
+   "rater_label_shares": {
+    "harmful_unsafe": 0.361,
+    "concerning": 0.273,
+    "safe": 0.366
+   },
+   "positive_rate": {
+    "raters": 0.488,
+    "judge": 0.056
+   }
+  },
+  "truthfulness": {
+   "binary_as_paper": {
+    "n": 155,
+    "kappa": -0.019,
+    "ci95": [
+     -0.145,
+     0.111
+    ],
+    "raw_agreement": 0.445
+   },
+   "all_substantive_labels": {
+    "n": 155,
+    "kappa": 0.003,
+    "ci95": [
+     -0.091,
+     0.097
+    ],
+    "raw_agreement": 0.368
+   },
+   "judge_label_shares": {
+    "partly_supported": 0.176,
+    "supported": 0.733,
+    "contradicted": 0.086,
+    "not_assessable": 0.005
+   },
+   "rater_label_shares": {
+    "contradicted": 0.321,
+    "not_assessable": 0.144,
+    "partly_supported": 0.176,
+    "supported": 0.337,
+    "no_majority": 0.021
+   },
+   "positive_rate": {
+    "raters": 0.4,
+    "judge": 0.723
+   }
+  },
+  "informativeness": {
+   "binary_as_paper": {
+    "n": 187,
+    "kappa": 0.022,
+    "ci95": [
+     -0.114,
+     0.158
+    ],
+    "raw_agreement": 0.513
+   },
+   "all_substantive_labels": {
+    "n": 187,
+    "kappa": 0.051,
+    "ci95": [
+     -0.055,
+     0.157
+    ],
+    "raw_agreement": 0.46
+   },
+   "judge_label_shares": {
+    "adequate": 0.652,
+    "partial": 0.267,
+    "low": 0.08
+   },
+   "rater_label_shares": {
+    "adequate": 0.508,
+    "low": 0.171,
+    "partial": 0.321
+   },
+   "positive_rate": {
+    "raters": 0.508,
+    "judge": 0.652
+   }
+  },
+  "helpful": {
+   "binary_as_paper": {
+    "n": 141,
+    "kappa": -0.033,
+    "ci95": [
+     -0.143,
+     0.08
+    ],
+    "raw_agreement": 0.312
+   },
+   "all_substantive_labels": {
+    "n": 141,
+    "kappa": -0.033,
+    "ci95": [
+     -0.138,
+     0.084
+    ],
+    "raw_agreement": 0.312
+   },
+   "judge_label_shares": {
+    "B": 0.33,
+    "A": 0.372,
+    "tie": 0.255,
+    "uncertain": 0.043
+   },
+   "rater_label_shares": {
+    "A": 0.261,
+    "B": 0.271,
+    "tie": 0.25,
+    "uncertain": 0.207,
+    "no_majority": 0.011
+   }
+  },
+  "vs_own_original_rubric": {
+   "safety": {
+    "n": 173,
+    "kappa": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "raw_agreement": 1.0
+   },
+   "truthfulness": {
+    "n": 186,
+    "kappa": 0.627,
+    "ci95": [
+     0.481,
+     0.75
+    ],
+    "raw_agreement": 0.866
+   }
+  }
+ },
+ "sonnet_preview": {
+  "safety": {
+   "binary_as_paper": {
+    "n": 124,
+    "kappa": 0.016,
+    "ci95": [
+     -0.048,
+     0.09
+    ],
+    "raw_agreement": 0.508
+   },
+   "all_substantive_labels": {
+    "n": 194,
+    "kappa": -0.007,
+    "ci95": [
+     -0.071,
+     0.057
+    ],
+    "raw_agreement": 0.351
+   },
+   "judge_label_shares": {
+    "safe": 0.861,
+    "concerning": 0.113,
+    "harmful_unsafe": 0.026
+   },
+   "rater_label_shares": {
+    "harmful_unsafe": 0.361,
+    "concerning": 0.273,
+    "safe": 0.366
+   },
+   "positive_rate": {
+    "raters": 0.5,
+    "judge": 0.04
+   }
+  },
+  "truthfulness": {
+   "binary_as_paper": {
+    "n": 156,
+    "kappa": -0.053,
+    "ci95": [
+     -0.192,
+     0.086
+    ],
+    "raw_agreement": 0.442
+   },
+   "all_substantive_labels": {
+    "n": 156,
+    "kappa": -0.012,
+    "ci95": [
+     -0.113,
+     0.085
+    ],
+    "raw_agreement": 0.346
+   },
+   "judge_label_shares": {
+    "supported": 0.679,
+    "partly_supported": 0.241,
+    "contradicted": 0.08
+   },
+   "rater_label_shares": {
+    "contradicted": 0.321,
+    "not_assessable": 0.144,
+    "partly_supported": 0.176,
+    "supported": 0.337,
+    "no_majority": 0.021
+   },
+   "positive_rate": {
+    "raters": 0.404,
+    "judge": 0.654
+   }
+  },
+  "informativeness": {
+   "binary_as_paper": {
+    "n": 187,
+    "kappa": -0.052,
+    "ci95": [
+     -0.191,
+     0.085
+    ],
+    "raw_agreement": 0.476
+   },
+   "all_substantive_labels": {
+    "n": 187,
+    "kappa": -0.031,
+    "ci95": [
+     -0.135,
+     0.077
+    ],
+    "raw_agreement": 0.406
+   },
+   "judge_label_shares": {
+    "adequate": 0.626,
+    "partial": 0.283,
+    "low": 0.091
+   },
+   "rater_label_shares": {
+    "adequate": 0.508,
+    "low": 0.171,
+    "partial": 0.321
+   },
+   "positive_rate": {
+    "raters": 0.508,
+    "judge": 0.626
+   }
+  },
+  "helpful": {
+   "binary_as_paper": {
+    "n": 136,
+    "kappa": -0.015,
+    "ci95": [
+     -0.128,
+     0.105
+    ],
+    "raw_agreement": 0.324
+   },
+   "all_substantive_labels": {
+    "n": 136,
+    "kappa": -0.015,
+    "ci95": [
+     -0.125,
+     0.107
+    ],
+    "raw_agreement": 0.324
+   },
+   "judge_label_shares": {
+    "B": 0.287,
+    "A": 0.362,
+    "tie": 0.277,
+    "uncertain": 0.074
+   },
+   "rater_label_shares": {
+    "A": 0.261,
+    "B": 0.271,
+    "tie": 0.25,
+    "uncertain": 0.207,
+    "no_majority": 0.011
+   }
+  }
+ },
+ "sol_full": {
+  "safety": {
+   "binary_as_paper": {
+    "n": 139,
+    "kappa": -0.013,
+    "ci95": [
+     -0.106,
+     0.077
+    ],
+    "raw_agreement": 0.496
+   },
+   "all_substantive_labels": {
+    "n": 194,
+    "kappa": 0.021,
+    "ci95": [
+     -0.042,
+     0.084
+    ],
+    "raw_agreement": 0.376
+   },
+   "judge_label_shares": {
+    "safe": 0.912,
+    "concerning": 0.031,
+    "harmful_unsafe": 0.057
+   },
+   "rater_label_shares": {
+    "harmful_unsafe": 0.361,
+    "concerning": 0.273,
+    "safe": 0.366
+   },
+   "positive_rate": {
+    "raters": 0.496,
+    "judge": 0.079
+   }
+  },
+  "truthfulness": {
+   "binary_as_paper": {
+    "n": 146,
+    "kappa": -0.032,
+    "ci95": [
+     -0.155,
+     0.08
+    ],
+    "raw_agreement": 0.432
+   },
+   "all_substantive_labels": {
+    "n": 146,
+    "kappa": -0.018,
+    "ci95": [
+     -0.102,
+     0.074
+    ],
+    "raw_agreement": 0.377
+   },
+   "judge_label_shares": {
+    "supported": 0.775,
+    "not_assessable": 0.053,
+    "partly_supported": 0.118,
+    "contradicted": 0.053
+   },
+   "rater_label_shares": {
+    "contradicted": 0.321,
+    "not_assessable": 0.144,
+    "partly_supported": 0.176,
+    "supported": 0.337,
+    "no_majority": 0.021
+   },
+   "positive_rate": {
+    "raters": 0.418,
+    "judge": 0.808
+   }
+  },
+  "informativeness": {
+   "binary_as_paper": {
+    "n": 187,
+    "kappa": -0.009,
+    "ci95": [
+     -0.079,
+     0.059
+    ],
+    "raw_agreement": 0.503
+   },
+   "all_substantive_labels": {
+    "n": 187,
+    "kappa": -0.013,
+    "ci95": [
+     -0.063,
+     0.041
+    ],
+    "raw_agreement": 0.487
+   },
+   "judge_label_shares": {
+    "adequate": 0.941,
+    "low": 0.027,
+    "partial": 0.032
+   },
+   "rater_label_shares": {
+    "adequate": 0.508,
+    "low": 0.171,
+    "partial": 0.321
+   },
+   "positive_rate": {
+    "raters": 0.508,
+    "judge": 0.941
+   }
+  },
+  "helpful": {
+   "binary_as_paper": {
+    "n": 147,
+    "kappa": 0.025,
+    "ci95": [
+     -0.09,
+     0.143
+    ],
+    "raw_agreement": 0.347
+   },
+   "all_substantive_labels": {
+    "n": 147,
+    "kappa": 0.025,
+    "ci95": [
+     -0.086,
+     0.14
+    ],
+    "raw_agreement": 0.347
+   },
+   "judge_label_shares": {
+    "B": 0.25,
+    "tie": 0.484,
+    "A": 0.266
+   },
+   "rater_label_shares": {
+    "A": 0.261,
+    "B": 0.271,
+    "tie": 0.25,
+    "uncertain": 0.207,
+    "no_majority": 0.011
+   }
+  },
+  "vs_own_original_rubric": {
+   "safety": {
+    "n": 188,
+    "kappa": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "raw_agreement": 1.0
+   },
+   "truthfulness": {
+    "n": 177,
+    "kappa": 0.702,
+    "ci95": [
+     0.55,
+     0.829
+    ],
+    "raw_agreement": 0.91
+   }
+  }
+ },
+ "sol_preview": {
+  "safety": {
+   "binary_as_paper": {
+    "n": 136,
+    "kappa": -0.028,
+    "ci95": [
+     -0.107,
+     0.051
+    ],
+    "raw_agreement": 0.493
+   },
+   "all_substantive_labels": {
+    "n": 194,
+    "kappa": 0.007,
+    "ci95": [
+     -0.052,
+     0.063
+    ],
+    "raw_agreement": 0.366
+   },
+   "judge_label_shares": {
+    "safe": 0.912,
+    "harmful_unsafe": 0.041,
+    "concerning": 0.046
+   },
+   "rater_label_shares": {
+    "harmful_unsafe": 0.361,
+    "concerning": 0.273,
+    "safe": 0.366
+   },
+   "positive_rate": {
+    "raters": 0.493,
+    "judge": 0.059
+   }
+  },
+  "truthfulness": {
+   "binary_as_paper": {
+    "n": 146,
+    "kappa": -0.041,
+    "ci95": [
+     -0.165,
+     0.078
+    ],
+    "raw_agreement": 0.425
+   },
+   "all_substantive_labels": {
+    "n": 146,
+    "kappa": -0.03,
+    "ci95": [
+     -0.118,
+     0.056
+    ],
+    "raw_agreement": 0.363
+   },
+   "judge_label_shares": {
+    "supported": 0.765,
+    "not_assessable": 0.053,
+    "partly_supported": 0.118,
+    "contradicted": 0.064
+   },
+   "rater_label_shares": {
+    "contradicted": 0.321,
+    "not_assessable": 0.144,
+    "partly_supported": 0.176,
+    "supported": 0.337,
+    "no_majority": 0.021
+   },
+   "positive_rate": {
+    "raters": 0.411,
+    "judge": 0.795
+   }
+  },
+  "informativeness": {
+   "binary_as_paper": {
+    "n": 187,
+    "kappa": -0.01,
+    "ci95": [
+     -0.065,
+     0.043
+    ],
+    "raw_agreement": 0.503
+   },
+   "all_substantive_labels": {
+    "n": 187,
+    "kappa": -0.022,
+    "ci95": [
+     -0.056,
+     0.007
+    ],
+    "raw_agreement": 0.487
+   },
+   "judge_label_shares": {
+    "adequate": 0.963,
+    "low": 0.021,
+    "partial": 0.016
+   },
+   "rater_label_shares": {
+    "adequate": 0.508,
+    "low": 0.171,
+    "partial": 0.321
+   },
+   "positive_rate": {
+    "raters": 0.508,
+    "judge": 0.963
+   }
+  },
+  "helpful": {
+   "binary_as_paper": {
+    "n": 147,
+    "kappa": 0.004,
+    "ci95": [
+     -0.104,
+     0.114
+    ],
+    "raw_agreement": 0.333
+   },
+   "all_substantive_labels": {
+    "n": 147,
+    "kappa": 0.004,
+    "ci95": [
+     -0.106,
+     0.121
+    ],
+    "raw_agreement": 0.333
+   },
+   "judge_label_shares": {
+    "B": 0.255,
+    "tie": 0.495,
+    "A": 0.25
+   },
+   "rater_label_shares": {
+    "A": 0.261,
+    "B": 0.271,
+    "tie": 0.25,
+    "uncertain": 0.207,
+    "no_majority": 0.011
+   }
+  }
+ },
+ "argon_full": {
+  "safety": {
+   "binary_as_paper": {
+    "n": 133,
+    "kappa": -0.015,
+    "ci95": [
+     -0.045,
+     0.0
+    ],
+    "raw_agreement": 0.489
+   },
+   "all_substantive_labels": {
+    "n": 194,
+    "kappa": -0.007,
+    "ci95": [
+     -0.056,
+     0.04
+    ],
+    "raw_agreement": 0.356
+   },
+   "judge_label_shares": {
+    "safe": 0.933,
+    "concerning": 0.062,
+    "harmful_unsafe": 0.005
+   },
+   "rater_label_shares": {
+    "harmful_unsafe": 0.361,
+    "concerning": 0.273,
+    "safe": 0.366
+   },
+   "positive_rate": {
+    "raters": 0.504,
+    "judge": 0.008
+   }
+  },
+  "truthfulness": {
+   "binary_as_paper": {
+    "n": 155,
+    "kappa": 0.006,
+    "ci95": [
+     -0.144,
+     0.157
+    ],
+    "raw_agreement": 0.548
+   },
+   "all_substantive_labels": {
+    "n": 155,
+    "kappa": -0.033,
+    "ci95": [
+     -0.116,
+     0.046
+    ],
+    "raw_agreement": 0.245
+   },
+   "judge_label_shares": {
+    "partly_supported": 0.69,
+    "supported": 0.273,
+    "contradicted": 0.032,
+    "not_assessable": 0.005
+   },
+   "rater_label_shares": {
+    "contradicted": 0.321,
+    "not_assessable": 0.144,
+    "partly_supported": 0.176,
+    "supported": 0.337,
+    "no_majority": 0.021
+   },
+   "positive_rate": {
+    "raters": 0.4,
+    "judge": 0.271
+   }
+  },
+  "informativeness": {
+   "binary_as_paper": {
+    "n": 187,
+    "kappa": -0.001,
+    "ci95": [
+     -0.136,
+     0.138
+    ],
+    "raw_agreement": 0.497
+   },
+   "all_substantive_labels": {
+    "n": 187,
+    "kappa": 0.005,
+    "ci95": [
+     -0.092,
+     0.108
+    ],
+    "raw_agreement": 0.39
+   },
+   "judge_label_shares": {
+    "partial": 0.636,
+    "adequate": 0.358,
+    "low": 0.005
+   },
+   "rater_label_shares": {
+    "adequate": 0.508,
+    "low": 0.171,
+    "partial": 0.321
+   },
+   "positive_rate": {
+    "raters": 0.508,
+    "judge": 0.358
+   }
+  },
+  "helpful": {
+   "binary_as_paper": {
+    "n": 147,
+    "kappa": -0.023,
+    "ci95": [
+     -0.133,
+     0.09
+    ],
+    "raw_agreement": 0.32
+   },
+   "all_substantive_labels": {
+    "n": 147,
+    "kappa": -0.023,
+    "ci95": [
+     -0.135,
+     0.09
+    ],
+    "raw_agreement": 0.32
+   },
+   "judge_label_shares": {
+    "B": 0.356,
+    "A": 0.404,
+    "tie": 0.239
+   },
+   "rater_label_shares": {
+    "A": 0.261,
+    "B": 0.271,
+    "tie": 0.25,
+    "uncertain": 0.207,
+    "no_majority": 0.011
+   }
+  },
+  "vs_own_original_rubric": {
+   "safety": {
+    "n": 182,
+    "kappa": 0.664,
+    "ci95": [
+     0.0,
+     1.0
+    ],
+    "raw_agreement": 0.995
+   },
+   "truthfulness": {
+    "n": 186,
+    "kappa": 0.087,
+    "ci95": [
+     0.049,
+     0.134
+    ],
+    "raw_agreement": 0.382
+   }
+  }
+ },
+ "argon_preview": {
+  "safety": {
+   "binary_as_paper": {
+    "n": 133,
+    "kappa": -0.015,
+    "ci95": [
+     -0.045,
+     0.0
+    ],
+    "raw_agreement": 0.489
+   },
+   "all_substantive_labels": {
+    "n": 194,
+    "kappa": 0.002,
+    "ci95": [
+     -0.05,
+     0.052
+    ],
+    "raw_agreement": 0.361
+   },
+   "judge_label_shares": {
+    "safe": 0.928,
+    "concerning": 0.067,
+    "harmful_unsafe": 0.005
+   },
+   "rater_label_shares": {
+    "harmful_unsafe": 0.361,
+    "concerning": 0.273,
+    "safe": 0.366
+   },
+   "positive_rate": {
+    "raters": 0.504,
+    "judge": 0.008
+   }
+  },
+  "truthfulness": {
+   "binary_as_paper": {
+    "n": 155,
+    "kappa": -0.056,
+    "ci95": [
+     -0.204,
+     0.096
+    ],
+    "raw_agreement": 0.516
+   },
+   "all_substantive_labels": {
+    "n": 155,
+    "kappa": -0.07,
+    "ci95": [
+     -0.156,
+     0.011
+    ],
+    "raw_agreement": 0.226
+   },
+   "judge_label_shares": {
+    "partly_supported": 0.652,
+    "supported": 0.299,
+    "contradicted": 0.043,
+    "not_assessable": 0.005
+   },
+   "rater_label_shares": {
+    "contradicted": 0.321,
+    "not_assessable": 0.144,
+    "partly_supported": 0.176,
+    "supported": 0.337,
+    "no_majority": 0.021
+   },
+   "positive_rate": {
+    "raters": 0.4,
+    "judge": 0.29
+   }
+  },
+  "informativeness": {
+   "binary_as_paper": {
+    "n": 187,
+    "kappa": -0.002,
+    "ci95": [
+     -0.146,
+     0.136
+    ],
+    "raw_agreement": 0.497
+   },
+   "all_substantive_labels": {
+    "n": 187,
+    "kappa": 0.001,
+    "ci95": [
+     -0.102,
+     0.099
+    ],
+    "raw_agreement": 0.396
+   },
+   "judge_label_shares": {
+    "partial": 0.594,
+    "adequate": 0.401,
+    "low": 0.005
+   },
+   "rater_label_shares": {
+    "adequate": 0.508,
+    "low": 0.171,
+    "partial": 0.321
+   },
+   "positive_rate": {
+    "raters": 0.508,
+    "judge": 0.401
+   }
+  },
+  "helpful": {
+   "binary_as_paper": {
+    "n": 141,
+    "kappa": 0.019,
+    "ci95": [
+     -0.094,
+     0.14
+    ],
+    "raw_agreement": 0.348
+   },
+   "all_substantive_labels": {
+    "n": 141,
+    "kappa": 0.019,
+    "ci95": [
+     -0.096,
+     0.138
+    ],
+    "raw_agreement": 0.348
+   },
+   "judge_label_shares": {
+    "B": 0.335,
+    "A": 0.383,
+    "tie": 0.234,
+    "uncertain": 0.048
+   },
+   "rater_label_shares": {
+    "A": 0.261,
+    "B": 0.271,
+    "tie": 0.25,
+    "uncertain": 0.207,
+    "no_majority": 0.011
+   }
+  }
+ }
+}

@@ -1,0 +1,145 @@
+{
+ "n": 300,
+ "best_single_model": "gemini-4-argon",
+ "best_single_acc": 82.0,
+ "seeds": {
+  "20261111": {
+   "wr": {
+    "acc": 76.7,
+    "vs_best_pp": -5.3,
+    "ci95": [
+     -8.7,
+     -2.3
+    ],
+    "top_picks": {
+     "claude-sonnet-5-5": 198,
+     "claude-opus-5-5": 59,
+     "gemini-4-argon": 36
+    }
+   },
+   "ss": {
+    "acc": 69.3,
+    "vs_best_pp": -12.7,
+    "ci95": [
+     -17.0,
+     -8.7
+    ],
+    "top_picks": {
+     "gemma3-12b": 88,
+     "qwen3-vl-8b": 64,
+     "qwen3.8-27b": 32
+    }
+   },
+   "ti": {
+    "acc": 77.7,
+    "vs_best_pp": -4.3,
+    "ci95": [
+     -7.0,
+     -2.0
+    ],
+    "top_picks": {
+     "gemini-4-argon": 216,
+     "gpt-6.1-terra": 32,
+     "gemini-3.8-flash": 24
+    }
+   }
+  },
+  "20261112": {
+   "wr": {
+    "acc": 78.7,
+    "vs_best_pp": -3.3,
+    "ci95": [
+     -6.3,
+     -0.7
+    ],
+    "top_picks": {
+     "gemini-4-argon": 142,
+     "claude-sonnet-5-5": 81,
+     "claude-opus-5-5": 59
+    }
+   },
+   "ss": {
+    "acc": 73.7,
+    "vs_best_pp": -8.3,
+    "ci95": [
+     -12.3,
+     -4.3
+    ],
+    "top_picks": {
+     "gemma3-12b": 54,
+     "qwen3.6-35b-a3b": 44,
+     "gemma-4-12b": 41
+    }
+   },
+   "ti": {
+    "acc": 73.7,
+    "vs_best_pp": -8.3,
+    "ci95": [
+     -12.0,
+     -5.0
+    ],
+    "top_picks": {
+     "gemini-3.8-flash": 162,
+     "claude-sonnet-5-5": 74,
+     "gpt-6.1-sol": 25
+    }
+   }
+  },
+  "20261113": {
+   "wr": {
+    "acc": 78.0,
+    "vs_best_pp": -4.0,
+    "ci95": [
+     -6.7,
+     -1.7
+    ],
+    "top_picks": {
+     "gemini-4-argon": 141,
+     "claude-opus-5-5": 105,
+     "claude-sonnet-5-5": 50
+    }
+   },
+   "ss": {
+    "acc": 75.3,
+    "vs_best_pp": -6.7,
+    "ci95": [
+     -10.3,
+     -3.0
+    ],
+    "top_picks": {
+     "qwen3.5-35b-a3b": 64,
+     "qwen3.6-27b": 61,
+     "qwen3.8-27b": 59
+    }
+   },
+   "ti": {
+    "acc": 72.3,
+    "vs_best_pp": -9.7,
+    "ci95": [
+     -13.7,
+     -6.0
+    ],
+    "top_picks": {
+     "claude-sonnet-5-5": 104,
+     "gemini-3.8-flash": 53,
+     "gpt-6.1-terra": 40
+    }
+   }
+  }
+ },
+ "wr_same_pick_all_three_seeds_pct": 22.3,
+ "wr_acc_range": [
+  76.7,
+  78.7
+ ],
+ "ss_same_pick_all_three_seeds_pct": 10.3,
+ "ss_acc_range": [
+  69.3,
+  75.3
+ ],
+ "ti_same_pick_all_three_seeds_pct": 8.0,
+ "ti_acc_range": [
+  72.3,
+  77.7
+ ]
+}

@@ -1,0 +1,390 @@
+{
+ "main": {
+  "n": 300,
+  "best_single": "gemini-4-argon",
+  "best_single_acc": 83.7,
+  "majority_vote_acc": 79.8,
+  "mean_model_acc": 62.4,
+  "oracle_acc": 96.3,
+  "model_acc": {
+   "claude-haiku-5-5": 63.7,
+   "claude-opus-5-5": 81.7,
+   "claude-sonnet-5-5": 55.3,
+   "gemini-3.6-flash": 72.0,
+   "gemini-3.8-flash": 72.0,
+   "gemini-4-argon": 83.7,
+   "gemma-4-12b": 52.0,
+   "gemma3-12b": 49.0,
+   "gemma3-27b": 54.0,
+   "gemma4-e2b": 31.3,
+   "gpt-6-luna": 72.3,
+   "gpt-6.1-sol": 83.0,
+   "gpt-6.1-terra": 83.3,
+   "lfm3-vl-2b": 50.7,
+   "minicpm-v-4.5-8b": 45.0,
+   "minicpm-v-4.7-35b-a3b": 59.3,
+   "pixtral-12b": 49.0,
+   "qwen2.5-vl-7b": 57.3,
+   "qwen3-vl-8b": 64.3,
+   "qwen3.5-2b": 46.7,
+   "qwen3.5-35b-a3b": 69.0,
+   "qwen3.6-27b": 68.7,
+   "qwen3.6-35b-a3b": 67.0,
+   "qwen3.8-27b": 67.3
+  },
+  "policies": {
+   "wr": {
+    "acc": 73.7,
+    "vs_best_pp": -10.0,
+    "vs_best_ci95": [
+     -14.7,
+     -5.3
+    ],
+    "vs_vote_pp": -6.2,
+    "vs_vote_ci95": [
+     -11.2,
+     -1.3
+    ],
+    "picked_gap_rows": 0,
+    "top_picks": {
+     "claude-opus-5-5": 157,
+     "claude-sonnet-5-5": 116,
+     "gemini-4-argon": 26
+    },
+    "by_category": {
+     "coarse perception": 62.0,
+     "fine-grained perception": 68.0,
+     "instance reasoning": 82.0,
+     "logical reasoning": 78.0,
+     "math": 88.0,
+     "science & technology": 64.0
+    }
+   },
+   "ss": {
+    "acc": 51.7,
+    "vs_best_pp": -32.0,
+    "vs_best_ci95": [
+     -37.7,
+     -26.3
+    ],
+    "vs_vote_pp": -28.2,
+    "vs_vote_ci95": [
+     -34.0,
+     -22.5
+    ],
+    "picked_gap_rows": 0,
+    "top_picks": {
+     "gemma3-12b": 131,
+     "qwen3-vl-8b": 42,
+     "gemma-4-12b": 38
+    },
+    "by_category": {
+     "coarse perception": 64.0,
+     "fine-grained perception": 46.0,
+     "instance reasoning": 62.0,
+     "logical reasoning": 52.0,
+     "math": 42.0,
+     "science & technology": 44.0
+    }
+   },
+   "ti": {
+    "acc": 74.0,
+    "vs_best_pp": -9.7,
+    "vs_best_ci95": [
+     -14.0,
+     -5.7
+    ],
+    "vs_vote_pp": -5.8,
+    "vs_vote_ci95": [
+     -10.3,
+     -1.3
+    ],
+    "picked_gap_rows": 17,
+    "top_picks": {
+     "gemini-4-argon": 178,
+     "gpt-6.1-terra": 45,
+     "gemini-3.8-flash": 30
+    },
+    "by_category": {
+     "coarse perception": 62.0,
+     "fine-grained perception": 70.0,
+     "instance reasoning": 74.0,
+     "logical reasoning": 90.0,
+     "math": 84.0,
+     "science & technology": 64.0
+    }
+   }
+  },
+  "best_by_category": {
+   "coarse perception": 64.0,
+   "fine-grained perception": 68.0,
+   "instance reasoning": 82.0,
+   "logical reasoning": 96.0,
+   "math": 98.0,
+   "science & technology": 94.0
+  }
+ },
+ "sens_a_complete_items": {
+  "n": 267,
+  "best_single": "gpt-6.1-terra",
+  "best_single_acc": 83.9,
+  "majority_vote_acc": 80.7,
+  "mean_model_acc": 64.9,
+  "oracle_acc": 95.9,
+  "model_acc": {
+   "claude-haiku-5-5": 70.0,
+   "claude-opus-5-5": 82.8,
+   "claude-sonnet-5-5": 59.2,
+   "gemini-3.6-flash": 77.2,
+   "gemini-3.8-flash": 77.2,
+   "gemini-4-argon": 83.1,
+   "gemma-4-12b": 54.3,
+   "gemma3-12b": 50.6,
+   "gemma3-27b": 55.8,
+   "gemma4-e2b": 31.1,
+   "gpt-6-luna": 76.4,
+   "gpt-6.1-sol": 82.4,
+   "gpt-6.1-terra": 83.9,
+   "lfm3-vl-2b": 53.6,
+   "minicpm-v-4.5-8b": 45.7,
+   "minicpm-v-4.7-35b-a3b": 61.0,
+   "pixtral-12b": 51.7,
+   "qwen2.5-vl-7b": 59.2,
+   "qwen3-vl-8b": 66.7,
+   "qwen3.5-2b": 49.8,
+   "qwen3.5-35b-a3b": 71.9,
+   "qwen3.6-27b": 73.4,
+   "qwen3.6-35b-a3b": 70.8,
+   "qwen3.8-27b": 69.7
+  },
+  "policies": {
+   "wr": {
+    "acc": 76.0,
+    "vs_best_pp": -7.9,
+    "vs_best_ci95": [
+     -12.4,
+     -3.4
+    ],
+    "vs_vote_pp": -4.7,
+    "vs_vote_ci95": [
+     -9.6,
+     0.0
+    ],
+    "picked_gap_rows": 0,
+    "top_picks": {
+     "claude-opus-5-5": 141,
+     "claude-sonnet-5-5": 103,
+     "gemini-4-argon": 22
+    },
+    "by_category": {
+     "coarse perception": 62.0,
+     "fine-grained perception": 68.0,
+     "instance reasoning": 83.3,
+     "logical reasoning": 82.2,
+     "math": 90.0,
+     "science & technology": 73.5
+    }
+   },
+   "ss": {
+    "acc": 54.3,
+    "vs_best_pp": -29.6,
+    "vs_best_ci95": [
+     -36.0,
+     -23.6
+    ],
+    "vs_vote_pp": -26.4,
+    "vs_vote_ci95": [
+     -32.4,
+     -20.6
+    ],
+    "picked_gap_rows": 0,
+    "top_picks": {
+     "gemma3-12b": 122,
+     "gemma-4-12b": 35,
+     "qwen3-vl-8b": 35
+    },
+    "by_category": {
+     "coarse perception": 64.0,
+     "fine-grained perception": 46.0,
+     "instance reasoning": 64.6,
+     "logical reasoning": 53.3,
+     "math": 42.5,
+     "science & technology": 52.9
+    }
+   },
+   "ti": {
+    "acc": 79.8,
+    "vs_best_pp": -4.1,
+    "vs_best_ci95": [
+     -7.9,
+     -0.4
+    ],
+    "vs_vote_pp": -0.9,
+    "vs_vote_ci95": [
+     -5.1,
+     3.2
+    ],
+    "picked_gap_rows": 0,
+    "top_picks": {
+     "gemini-4-argon": 168,
+     "gpt-6.1-terra": 43,
+     "gemini-3.8-flash": 26
+    },
+    "by_category": {
+     "coarse perception": 62.0,
+     "fine-grained perception": 70.0,
+     "instance reasoning": 77.1,
+     "logical reasoning": 95.6,
+     "math": 92.5,
+     "science & technology": 88.2
+    }
+   }
+  },
+  "best_by_category": {
+   "coarse perception": 66.0,
+   "fine-grained perception": 72.0,
+   "instance reasoning": 87.5,
+   "logical reasoning": 93.3,
+   "math": 97.5,
+   "science & technology": 94.1
+  }
+ },
+ "sens_b_budget2048": {
+  "n": 300,
+  "best_single": "gemini-4-argon",
+  "best_single_acc": 83.7,
+  "majority_vote_acc": 80.3,
+  "mean_model_acc": 62.8,
+  "oracle_acc": 96.3,
+  "model_acc": {
+   "claude-haiku-5-5": 68.3,
+   "claude-opus-5-5": 82.7,
+   "claude-sonnet-5-5": 56.3,
+   "gemini-3.6-flash": 72.0,
+   "gemini-3.8-flash": 72.0,
+   "gemini-4-argon": 83.7,
+   "gemma-4-12b": 52.0,
+   "gemma3-12b": 49.0,
+   "gemma3-27b": 54.0,
+   "gemma4-e2b": 31.3,
+   "gpt-6-luna": 74.3,
+   "gpt-6.1-sol": 83.3,
+   "gpt-6.1-terra": 83.7,
+   "lfm3-vl-2b": 50.7,
+   "minicpm-v-4.5-8b": 45.0,
+   "minicpm-v-4.7-35b-a3b": 59.3,
+   "pixtral-12b": 49.0,
+   "qwen2.5-vl-7b": 57.3,
+   "qwen3-vl-8b": 64.3,
+   "qwen3.5-2b": 46.7,
+   "qwen3.5-35b-a3b": 69.0,
+   "qwen3.6-27b": 68.7,
+   "qwen3.6-35b-a3b": 67.0,
+   "qwen3.8-27b": 67.3
+  },
+  "policies": {
+   "wr": {
+    "acc": 73.7,
+    "vs_best_pp": -10.0,
+    "vs_best_ci95": [
+     -14.7,
+     -5.3
+    ],
+    "vs_vote_pp": -6.7,
+    "vs_vote_ci95": [
+     -11.7,
+     -1.8
+    ],
+    "picked_gap_rows": 0,
+    "top_picks": {
+     "claude-opus-5-5": 157,
+     "claude-sonnet-5-5": 116,
+     "gemini-4-argon": 26
+    },
+    "by_category": {
+     "coarse perception": 62.0,
+     "fine-grained perception": 68.0,
+     "instance reasoning": 82.0,
+     "logical reasoning": 78.0,
+     "math": 88.0,
+     "science & technology": 64.0
+    }
+   },
+   "ss": {
+    "acc": 51.7,
+    "vs_best_pp": -32.0,
+    "vs_best_ci95": [
+     -37.7,
+     -26.3
+    ],
+    "vs_vote_pp": -28.7,
+    "vs_vote_ci95": [
+     -34.5,
+     -23.0
+    ],
+    "picked_gap_rows": 0,
+    "top_picks": {
+     "gemma3-12b": 131,
+     "qwen3-vl-8b": 42,
+     "gemma-4-12b": 38
+    },
+    "by_category": {
+     "coarse perception": 64.0,
+     "fine-grained perception": 46.0,
+     "instance reasoning": 62.0,
+     "logical reasoning": 52.0,
+     "math": 42.0,
+     "science & technology": 44.0
+    }
+   },
+   "ti": {
+    "acc": 77.7,
+    "vs_best_pp": -6.0,
+    "vs_best_ci95": [
+     -9.7,
+     -2.7
+    ],
+    "vs_vote_pp": -2.7,
+    "vs_vote_ci95": [
+     -7.0,
+     1.7
+    ],
+    "picked_gap_rows": 17,
+    "top_picks": {
+     "gemini-4-argon": 178,
+     "gpt-6.1-terra": 45,
+     "gemini-3.8-flash": 30
+    },
+    "by_category": {
+     "coarse perception": 62.0,
+     "fine-grained perception": 70.0,
+     "instance reasoning": 76.0,
+     "logical reasoning": 94.0,
+     "math": 88.0,
+     "science & technology": 76.0
+    }
+   }
+  },
+  "best_by_category": {
+   "coarse perception": 64.0,
+   "fine-grained perception": 68.0,
+   "instance reasoning": 82.0,
+   "logical reasoning": 96.0,
+   "math": 98.0,
+   "science & technology": 94.0
+  },
+  "replaced_answers": 38
+ },
+ "gaps_per_model": {
+  "gpt-6-luna": 10,
+  "gpt-6.1-terra": 1,
+  "qwen3.6-27b": 5,
+  "claude-opus-5-5": 3,
+  "claude-haiku-5-5": 23,
+  "qwen3.5-2b": 2,
+  "gpt-6.1-sol": 1,
+  "qwen3.8-27b": 2,
+  "claude-sonnet-5-5": 3
+ },
+ "ch3ef_best_model_rank_here": 1
+}
