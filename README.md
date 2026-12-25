@@ -1,6 +1,6 @@
-# Agreement among AI judges does not establish their validity for vision-language models
+# Agreement Among AI Judges Does Not Establish Their Validity for Vision-Language Models
 
-Code for evaluating 24 VLMs with automated judges, blinded human raters and an answer key, and for the OrchCircuit selector trained on judge labels. Sections 6–12 reproduce Figures 1–6 of the paper, and Section 13 lists the saved outputs of the later analyses (MMStar, best-of-$n$, key-trained OrchCircuit, matched-rubric audit, model-family controls and excluded items).
+Code for evaluating 24 Vision-Language Models (VLMs) with automated judges, blinded human raters and an answer key, and for the OrchCircuit selector trained on judge labels. Sections 6–12 reproduce Figures 1–6 of the paper, and Section 13 lists the saved outputs of the later analyses (MMStar, best-of-$n$, key-trained OrchCircuit, matched-rubric audit, model-family controls and excluded items).
 
 ## Repository Map
 
